@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Arena Market Oshodi — Oshodi's Premier Digital Marketplace</title>
+  <meta name="description" content="Shop shoes, clothes, electronics, fresh vegetables, fruits, abateur, kids materials and more at Arena Market Oshodi. Fast delivery & pickup across Lagos."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet"/>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link rel="stylesheet" href="css/splash.css"/>
+</head>
+<body>
+
+<!-- ═══════════════════════ NAVBAR ═════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="navbar-brand">
+      <div class="navbar-logo">🏪</div>
+      <span class="navbar-name">Arena Market <span>Oshodi</span><small>Oshodi's Finest</small></span>
+    </a>
+    <ul class="navbar-nav">
+      <li><a href="#home"            class="nav-link active">Home</a></li>
+      <li><a href="#market-sections" class="nav-link">Sections</a></li>
+      <li><a href="#services"        class="nav-link">Services</a></li>
+      <li><a href="#delivery"        class="nav-link">Delivery</a></li>
+      <li><a href="#payment"         class="nav-link">Payments</a></li>
+      <li><a href="#contact"         class="nav-link">Contact</a></li>
+    </ul>
+    <div class="navbar-actions">
+      <button class="cart-btn" onclick="window.location.href='dashboard.html'">
+        🛒 Cart <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <a href="login.html"  class="btn btn-ghost btn-sm">Sign In</a>
+      <a href="signup.html" class="btn btn-green btn-sm">Shop Now</a>
+    </div>
+    <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- ═══════════════════════ HERO ═══════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+  <div class="hero-glow-3"></div>
+  <div class="container hero-inner">
+
+    <!-- Left: Content -->
+    <div class="hero-content animate-fadeInUp">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Lagos's #1 Digital Market · Oshodi · 2026
+      </div>
+      <h1 class="hero-title">
+        Everything You Need<br/>
+        One <span class="accent-orange">Market</span>,<br/>
+        <span class="accent-gold">Infinite</span> Possibilities
+      </h1>
+      <p class="hero-desc">
+        From fresh farm produce and electronics to fashion, kids essentials and more —
+        Arena Market Oshodi brings the full Oshodi market experience to your fingertips.
+        Shop, pay securely, and get delivered to your door.
+      </p>
+      <div class="hero-actions">
+        <a href="signup.html" class="btn btn-green btn-lg">
+          Start Shopping
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+        </a>
+        <a href="#market-sections" class="btn btn-outline-white btn-lg">Browse Sections</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-val"><span data-counter="25000">0</span>+</div>
+          <div class="hero-stat-label">Products</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val"><span data-counter="8">0</span></div>
+          <div class="hero-stat-label">Sections</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val"><span data-counter="12000">0</span>+</div>
+          <div class="hero-stat-label">Happy Buyers</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val"><span data-counter="500">0</span>+</div>
+          <div class="hero-stat-label">Sellers</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Visual Card -->
+    <div class="hero-visual animate-slideInRight">
+      <div class="hero-card-stack">
+        <div class="hero-card-back"></div>
+        <div class="hero-card-back-2"></div>
+        <div class="hero-card-main">
+          <div class="hero-card-badge">🏪 Featured · Daily Fresh Deals</div>
+          <div class="hero-card-title">Premium Quality · Best Prices</div>
+          <div class="hero-card-sub">Verified Sellers · Secure Payments · Fast Delivery</div>
+          <div class="hero-card-price">From ₦500</div>
+          <div class="hero-card-specs">
+            <div class="hero-spec-row">
+              <span class="hero-spec-label">Product Range</span>
+              <div class="hero-spec-bar"><div class="hero-spec-fill" style="width:98%;"></div></div>
+              <span class="hero-spec-val">98%</span>
+            </div>
+            <div class="hero-spec-row">
+              <span class="hero-spec-label">Seller Trust</span>
+              <div class="hero-spec-bar"><div class="hero-spec-fill" style="width:95%;"></div></div>
+              <span class="hero-spec-val">95%</span>
+            </div>
+            <div class="hero-spec-row">
+              <span class="hero-spec-label">Delivery Speed</span>
+              <div class="hero-spec-bar"><div class="hero-spec-fill" style="width:92%;"></div></div>
+              <span class="hero-spec-val">92%</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-chip pc-1">👟 Shoes · From ₦3,500</div>
+        <div class="product-chip pc-2">⭐ 4.9 · 12,000+ Reviews</div>
+        <div class="product-chip pc-3">🚚 Same-day delivery Lagos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ SECTIONS PILL BAND ═════════════════════ -->
+<div class="sections-band">
+  <div class="container">
+    <div class="sections-band-inner">
+      <span class="sections-band-label">Browse by</span>
+      <span class="section-pill shoes"       onclick="scrollToSection('shoes-section')">👟 Shoes</span>
+      <span class="section-pill clothes"     onclick="scrollToSection('clothes-section')">👗 Clothes</span>
+      <span class="section-pill electronics" onclick="scrollToSection('electronics-section')">📱 Electronics</span>
+      <span class="section-pill veggies"     onclick="scrollToSection('veggies-section')">🥦 Veggies &amp; Peppers</span>
+      <span class="section-pill fruits"      onclick="scrollToSection('fruits-section')">🍎 Fruits</span>
+      <span class="section-pill abateur"     onclick="scrollToSection('abateur-section')">🥩 Abattoir</span>
+      <span class="section-pill kids"        onclick="scrollToSection('kids-section')">🧸 Kids</span>
+      <span class="section-pill others"      onclick="scrollToSection('others-section')">🛍 Others</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ MARKET SECTIONS OVERVIEW ═══════════════ -->
+<section class="section" id="market-sections" style="background:var(--bg);">
+  <div class="container">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-green mb-12">🏪 All Market Sections</span>
+      <h2 class="display-3">8 Premium Market Sections</h2>
+      <div class="divider"></div>
+      <p class="lead">Everything the legendary Oshodi market offers — now digitised, verified and delivered to you.</p>
+    </div>
+    <div class="grid-4 reveal">
+      <div class="market-section-card" onclick="scrollToSection('shoes-section')">
+        <div class="market-section-card-top shoes">👟<span class="market-section-tag"><span class="badge badge-hot">Hot</span></span></div>
+        <div class="market-section-card-body">
+          <div class="market-section-name">Shoes Section</div>
+          <div class="market-section-count">3,200+ styles · Men, Women, Kids</div>
+        </div>
+      </div>
+      <div class="market-section-card" onclick="scrollToSection('clothes-section')">
+        <div class="market-section-card-top clothes">👗<span class="market-section-tag"><span class="badge badge-new">New</span></span></div>
+        <div class="market-section-card-body">
+          <div class="market-section-name">Clothes Section</div>
+          <div class="market-section-count">5,800+ items · All styles</div>
+        </div>
+      </div>
+      <div class="market-section-card" onclick="scrollToSection('electronics-section')">
+        <div class="market-section-card-top electronics">📱</div>
+        <div class="market-section-card-body">
+          <div class="market-section-name">Electronics Section</div>
+          <div class="market-section-count">1,500+ gadgets · Phones, TVs &amp; more</div>
+        </div>
+      </div>
+      <div class="market-section-card" onclick="scrollToSection('veggies-section')">
+        <div class="market-section-card-top veggies">🥦</div>
+        <div class="market-section-card-body">
+          <div class="market-section-name">Vegetables &amp; Peppers</div>
+          <div class="market-section-count">Daily fresh stock · Farm direct</div>
+        </div>
+      </div>
+      <div class="market-section-card" onclick="scrollToSection('fruits-section')">
+        <div class="market-section-card-top fruits">🍎</div>
+        <div class="market-section-card-body">
+          <div class="market-section-name">Fruits Section</div>
+          <div class="market-section-count">Seasonal &amp; tropical · Fresh daily</div>
+        </div>
+      </div>
+      <div class="market-section-card" onclick="scrollToSection('abateur-section')">
+        <div class="market-section-card-top abateur">🥩</div>
+        <div class="market-section-card-body">
+          <div class="market-section-name">Abattoir Section</div>
+          <div class="market-section-count">Beef, chicken, goat · Halal &amp; standard</div>
+        </div>
+      </div>
+      <div class="market-section-card" onclick="scrollToSection('kids-section')">
+        <div class="market-section-card-top kids">🧸</div>
+        <div class="market-section-card-body">
+          <div class="market-section-name">Kids Materials</div>
+          <div class="market-section-count">Toys, clothes, school supplies</div>
+        </div>
+      </div>
+      <div class="market-section-card" onclick="scrollToSection('others-section')">
+        <div class="market-section-card-top others">🛍</div>
+        <div class="market-section-card-body">
+          <div class="market-section-name">Other Necessities</div>
+          <div class="market-section-count">Household, beauty, hardware &amp; more</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ SHOES SECTION ══════════════════════════ -->
+<section class="section" id="shoes-section" style="background:var(--bg-alt);">
+  <div class="container">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-green mb-12">👟 Shoes Section</span>
+      <h2 class="display-3">Step Into Style</h2>
+      <div class="divider"></div>
+      <p class="lead">Men's, women's and children's footwear — sneakers, heels, sandals, loafers, boots and everything in between.</p>
+    </div>
+    <div class="section-tabs reveal">
+      <span class="section-tab active">All</span>
+      <span class="section-tab">Men's</span>
+      <span class="section-tab">Women's</span>
+      <span class="section-tab">Kids'</span>
+      <span class="section-tab">Sports</span>
+    </div>
+    <div class="grid-4 reveal">
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#fff0f3,#ffd6dd);">👟
+          <span class="product-card-badge badge badge-hot">Hot</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Men's Sneakers</div>
+          <div class="product-card-title">Premium Canvas Sneakers</div>
+          <div class="product-card-price">₦7,500 <span class="old-price">₦10,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(248)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Premium Canvas Sneakers',7500,'shoes')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#f5f0ff,#e0d5ff);">👠
+          <span class="product-card-badge badge badge-new">New</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Women's Heels</div>
+          <div class="product-card-title">Elegant Block Heel Pumps</div>
+          <div class="product-card-price">₦12,000 <span class="old-price">₦15,500</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(183)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Elegant Block Heel Pumps',12000,'shoes')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#e8f5ff,#c8e8ff);">👞
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Men's Formal</div>
+          <div class="product-card-title">Oxford Leather Brogues</div>
+          <div class="product-card-price">₦18,500</div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★☆</span><span class="product-rating">(97)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Oxford Leather Brogues',18500,'shoes')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#fff8e1,#ffe0a0);">🥿
+          <span class="product-card-badge badge badge-emerald">Popular</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Women's Flats</div>
+          <div class="product-card-title">Ankara Print Flat Sandals</div>
+          <div class="product-card-price">₦5,500 <span class="old-price">₦7,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(312)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Ankara Print Flat Sandals',5500,'shoes')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-40 reveal">
+      <a href="signup.html" class="btn btn-outline btn-lg">View All Shoes →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CLOTHES SECTION ════════════════════════ -->
+<section class="section" id="clothes-section" style="background:var(--bg);">
+  <div class="container">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-violet mb-12">👗 Clothes Section</span>
+      <h2 class="display-3">Dress to Impress</h2>
+      <div class="divider"></div>
+      <p class="lead">Traditional and contemporary fashion — Ankara, aso-oke, corporate wear, casual streetwear and designer pieces.</p>
+    </div>
+    <div class="section-tabs reveal">
+      <span class="section-tab active">All</span>
+      <span class="section-tab">Traditional</span>
+      <span class="section-tab">Corporate</span>
+      <span class="section-tab">Casual</span>
+      <span class="section-tab">Accessories</span>
+    </div>
+    <div class="grid-4 reveal">
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#f0eaff,#d8ccff);">👘
+          <span class="product-card-badge badge badge-hot">Trending</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Traditional</div>
+          <div class="product-card-title">Premium Ankara Fabric Set</div>
+          <div class="product-card-price">₦8,500 <span class="old-price">₦11,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(421)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Premium Ankara Fabric Set',8500,'clothes')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#e8f8ff,#c0e8ff);">👔
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Corporate Men</div>
+          <div class="product-card-title">Italian Cut Suit (3-Piece)</div>
+          <div class="product-card-price">₦45,000 <span class="old-price">₦60,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(156)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Italian Cut Suit 3-Piece',45000,'clothes')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#fff5e8,#ffe0b0);">👗
+          <span class="product-card-badge badge badge-green">Sale</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Women's Evening</div>
+          <div class="product-card-title">Silk Aso-Oke Evening Gown</div>
+          <div class="product-card-price">₦22,000 <span class="old-price">₦28,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(289)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Silk Aso-Oke Evening Gown',22000,'clothes')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#e8fff5,#b0ffd8);">🧢
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Streetwear</div>
+          <div class="product-card-title">Oversized Graphic Hoodie</div>
+          <div class="product-card-price">₦6,500</div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★☆</span><span class="product-rating">(198)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Oversized Graphic Hoodie',6500,'clothes')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-40 reveal">
+      <a href="signup.html" class="btn btn-outline btn-lg">View All Clothes →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ ELECTRONICS SECTION ════════════════════ -->
+<section class="section" id="electronics-section" style="background:var(--bg-alt);">
+  <div class="container">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-teal mb-12">📱 Electronics Section</span>
+      <h2 class="display-3">Power Your World</h2>
+      <div class="divider"></div>
+      <p class="lead">Latest smartphones, laptops, TVs, home appliances and accessories — genuine products, competitive prices.</p>
+    </div>
+    <div class="section-tabs reveal">
+      <span class="section-tab active">All</span>
+      <span class="section-tab">Phones</span>
+      <span class="section-tab">Laptops</span>
+      <span class="section-tab">TVs</span>
+      <span class="section-tab">Appliances</span>
+    </div>
+    <div class="grid-4 reveal">
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#e8f4ff,#c0dcff);">📱
+          <span class="product-card-badge badge badge-teal">Genuine</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Smartphones</div>
+          <div class="product-card-title">Tecno Spark 20 Pro (256GB)</div>
+          <div class="product-card-price">₦185,000 <span class="old-price">₦210,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(562)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Tecno Spark 20 Pro',185000,'electronics')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#f0f0ff,#d8d8ff);">💻
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Laptops</div>
+          <div class="product-card-title">HP Pavilion 15 (Core i5 / 8GB)</div>
+          <div class="product-card-price">₦420,000 <span class="old-price">₦480,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(341)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('HP Pavilion 15',420000,'electronics')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#e0faff,#b0f0ff);">📺
+          <span class="product-card-badge badge badge-hot">Deal</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Smart TVs</div>
+          <div class="product-card-title">Hisense 55" 4K QLED Smart TV</div>
+          <div class="product-card-price">₦280,000 <span class="old-price">₦320,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(218)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Hisense 55 QLED TV',280000,'electronics')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#fff0f3,#ffd0da);">🔌
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Accessories</div>
+          <div class="product-card-title">Original Type-C Fast Charger 65W</div>
+          <div class="product-card-price">₦4,500 <span class="old-price">₦6,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★☆</span><span class="product-rating">(876)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Fast Charger 65W',4500,'electronics')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-40 reveal">
+      <a href="signup.html" class="btn btn-outline btn-lg">View All Electronics →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ VEGETABLES & PEPPERS ════════════════════ -->
+<section class="section" id="veggies-section" style="background:var(--bg);">
+  <div class="container">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-emerald mb-12">🥦 Vegetables &amp; Peppers</span>
+      <h2 class="display-3">Farm-Fresh Daily Produce</h2>
+      <div class="divider"></div>
+      <p class="lead">Directly sourced from trusted farms — tomatoes, peppers, onions, leafy vegetables, ugu, waterleaf and all your daily cooking needs.</p>
+    </div>
+    <div class="section-tabs reveal">
+      <span class="section-tab active">All</span>
+      <span class="section-tab">Tomatoes &amp; Peppers</span>
+      <span class="section-tab">Leafy Veg</span>
+      <span class="section-tab">Root Veg</span>
+      <span class="section-tab">Spices</span>
+    </div>
+    <div class="grid-4 reveal">
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#e8fff0,#b0ffc8);">🍅
+          <span class="product-card-badge badge badge-emerald">Fresh</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Tomatoes &amp; Peppers</div>
+          <div class="product-card-title">Mixed Tomato &amp; Pepper Basket (5kg)</div>
+          <div class="product-card-price">₦3,200 <span class="old-price">₦4,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(1,204)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Tomato Pepper Basket 5kg',3200,'vegetables')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#f0fff0,#c0ffc0);">🥬
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Leafy Vegetables</div>
+          <div class="product-card-title">Ugu Leaf Bundle (Large)</div>
+          <div class="product-card-price">₦800</div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(892)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Ugu Leaf Bundle',800,'vegetables')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#fffbe8,#fff0a0);">🧅
+          <span class="product-card-badge badge badge-gold">Bulk Deal</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Root Vegetables</div>
+          <div class="product-card-title">Red Onions (10kg Bag)</div>
+          <div class="product-card-price">₦6,500 <span class="old-price">₦8,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(678)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Red Onions 10kg',6500,'vegetables')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#fff5e0,#ffdd80);">🌶️
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Spices</div>
+          <div class="product-card-title">Dried Cameroon Pepper (500g)</div>
+          <div class="product-card-price">₦1,800 <span class="old-price">₦2,500</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(543)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Cameroon Pepper 500g',1800,'vegetables')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-40 reveal">
+      <a href="signup.html" class="btn btn-outline btn-lg">View All Vegetables →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FRUITS SECTION ══════════════════════════ -->
+<section class="section" id="fruits-section" style="background:var(--bg-alt);">
+  <div class="container">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-gold mb-12">🍎 Fruits Section</span>
+      <h2 class="display-3">Nature's Sweetest Gifts</h2>
+      <div class="divider"></div>
+      <p class="lead">Seasonal and tropical fruits — watermelon, mango, pineapple, banana, oranges and exotic imports, fresh every morning.</p>
+    </div>
+    <div class="grid-4 reveal">
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#ffe8e8,#ffb0b0);">🍉
+          <span class="product-card-badge badge badge-emerald">Fresh</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Tropical Fruits</div>
+          <div class="product-card-title">Whole Watermelon (Large)</div>
+          <div class="product-card-price">₦2,500 <span class="old-price">₦3,200</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(1,087)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Whole Watermelon Large',2500,'fruits')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#fff8e0,#ffe080);">🥭
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Stone Fruits</div>
+          <div class="product-card-title">Nigerian Mango (Dozen)</div>
+          <div class="product-card-price">₦1,500</div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(934)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Nigerian Mango Dozen',1500,'fruits')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#e8fff8,#a0ffd8);">🍍
+          <span class="product-card-badge badge badge-teal">Seasonal</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Citrus</div>
+          <div class="product-card-title">Sweet Pineapple (Whole)</div>
+          <div class="product-card-price">₦1,200 <span class="old-price">₦1,800</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(721)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Sweet Pineapple',1200,'fruits')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#fff5e8,#ffd8a0);">🍊
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Citrus Fruits</div>
+          <div class="product-card-title">Valencia Oranges (1 Dozen)</div>
+          <div class="product-card-price">₦900 <span class="old-price">₦1,200</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★☆</span><span class="product-rating">(612)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Valencia Oranges Dozen',900,'fruits')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-40 reveal">
+      <a href="signup.html" class="btn btn-outline btn-lg">View All Fruits →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ ABATTOIR SECTION ════════════════════════ -->
+<section class="section" id="abateur-section" style="background:var(--bg);">
+  <div class="container">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-coral mb-12">🥩 Abattoir Section</span>
+      <h2 class="display-3">Premium Fresh Meat & Poultry</h2>
+      <div class="divider"></div>
+      <p class="lead">Hygienically processed beef, goat, chicken and fish — Halal-certified, freshly slaughtered and delivered the same day.</p>
+    </div>
+    <div class="grid-4 reveal">
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#ffe8e0,#ffb090);">🥩
+          <span class="product-card-badge badge badge-emerald">Halal</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Beef</div>
+          <div class="product-card-title">Fresh Cow Beef (1kg) — Boneless</div>
+          <div class="product-card-price">₦4,800 <span class="old-price">₦5,500</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(1,342)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Fresh Cow Beef 1kg',4800,'abateur')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#fff5f0,#ffd5c0);">🐔
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Poultry</div>
+          <div class="product-card-title">Whole Broiler Chicken (1.5kg)</div>
+          <div class="product-card-price">₦5,200 <span class="old-price">₦6,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(2,156)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Whole Broiler Chicken',5200,'abateur')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#e8ffe8,#a0ffa0);">🐐
+          <span class="product-card-badge badge badge-hot">Special</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Goat Meat</div>
+          <div class="product-card-title">Fresh Goat Meat (1kg) — Cut</div>
+          <div class="product-card-price">₦5,500 <span class="old-price">₦6,500</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(876)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Fresh Goat Meat 1kg',5500,'abateur')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#e0f8ff,#a0e8ff);">🐟
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Fish</div>
+          <div class="product-card-title">Tilapia Fish (Frozen 1kg)</div>
+          <div class="product-card-price">₦3,200 <span class="old-price">₦4,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★☆</span><span class="product-rating">(1,098)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Tilapia Fish 1kg',3200,'abateur')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-40 reveal">
+      <a href="signup.html" class="btn btn-outline btn-lg">View All Meats →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ KIDS MATERIALS ══════════════════════════ -->
+<section class="section" id="kids-section" style="background:var(--bg-alt);">
+  <div class="container">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-gold mb-12">🧸 Kids Materials Section</span>
+      <h2 class="display-3">Everything for Little Ones</h2>
+      <div class="divider"></div>
+      <p class="lead">Educational toys, school supplies, children's clothing, baby essentials and fun accessories for every age group.</p>
+    </div>
+    <div class="grid-4 reveal">
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#fff8d0,#ffe880);">🧸
+          <span class="product-card-badge badge badge-new">Popular</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Toys &amp; Games</div>
+          <div class="product-card-title">STEM Building Blocks Set (200pcs)</div>
+          <div class="product-card-price">₦8,500 <span class="old-price">₦12,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(654)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('STEM Building Blocks',8500,'kids')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#e8f0ff,#c0d8ff);">🎒
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">School Supplies</div>
+          <div class="product-card-title">Cartoon School Bag + Pencil Case</div>
+          <div class="product-card-price">₦6,200 <span class="old-price">₦8,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(431)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Cartoon School Bag Set',6200,'kids')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#ffe8f8,#ffc0e8);">👶
+          <span class="product-card-badge badge badge-green">Baby</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Baby Essentials</div>
+          <div class="product-card-title">Baby Romper Set (0–12 months)</div>
+          <div class="product-card-price">₦4,500 <span class="old-price">₦6,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(812)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Baby Romper Set',4500,'kids')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#e8fff0,#b0ffc8);">📚
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Educational</div>
+          <div class="product-card-title">Primary School Workbook Pack (8 books)</div>
+          <div class="product-card-price">₦3,800 <span class="old-price">₦5,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★☆</span><span class="product-rating">(329)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Primary School Workbooks',3800,'kids')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ OTHER NECESSITIES ═══════════════════════ -->
+<section class="section" id="others-section" style="background:var(--bg);">
+  <div class="container">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-navy mb-12">🛍 Other Necessities</span>
+      <h2 class="display-3">Everything Else You Need</h2>
+      <div class="divider"></div>
+      <p class="lead">Household essentials, beauty products, cleaning supplies, hardware tools and everything that makes daily life easier.</p>
+    </div>
+    <div class="grid-4 reveal">
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#f0f8ff,#c8e8ff);">🏠
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Household</div>
+          <div class="product-card-title">Premium Non-Stick Cooking Pot Set</div>
+          <div class="product-card-price">₦12,500 <span class="old-price">₦16,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(567)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Non-Stick Pot Set',12500,'others')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#fff0f8,#ffd0ee);">💄
+          <span class="product-card-badge badge badge-hot">Best Seller</span>
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Beauty</div>
+          <div class="product-card-title">Shea Butter Body Cream (500ml)</div>
+          <div class="product-card-price">₦2,800 <span class="old-price">₦3,500</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(1,432)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Shea Butter Body Cream',2800,'others')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#edfff0,#b8ffc8);">🧹
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Cleaning</div>
+          <div class="product-card-title">Hygienic Cleaning Supplies Bundle</div>
+          <div class="product-card-price">₦5,500 <span class="old-price">₦7,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★☆</span><span class="product-rating">(298)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Cleaning Supplies Bundle',5500,'others')">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img" style="background:linear-gradient(135deg,#fff8e0,#ffe8a0);">🔧
+          <div class="product-card-wishlist" onclick="toggleWishlist(this)">🤍</div>
+        </div>
+        <div class="product-card-body">
+          <div class="product-card-category">Hardware</div>
+          <div class="product-card-title">Professional Tool Kit (32-piece)</div>
+          <div class="product-card-price">₦9,800 <span class="old-price">₦13,000</span></div>
+        </div>
+        <div class="product-card-footer">
+          <span class="product-stars">★★★★★</span><span class="product-rating">(412)</span>
+          <button class="btn btn-green btn-xs" onclick="addToCart('Professional Tool Kit',9800,'others')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ PAYMENT SECTION ════════════════════════ -->
+<section class="section" id="payment" style="background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);">
+  <div class="container">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-gold mb-12">💳 Secure Payments</span>
+      <h2 class="display-3" style="color:#fff;">Multiple Ways to Pay</h2>
+      <div class="divider"></div>
+      <p class="lead" style="color:rgba(255,255,255,.72);">Every transaction is protected by bank-grade encryption and our buyer protection guarantee. Pay your way — fast, safe, convenient.</p>
+    </div>
+    <div class="payment-grid reveal">
+      <div class="payment-card">
+        <div class="payment-icon">💳</div>
+        <div class="payment-name">Debit / Credit Card</div>
+        <div class="payment-sub">Visa, Mastercard, Verve</div>
+      </div>
+      <div class="payment-card">
+        <div class="payment-icon">🏦</div>
+        <div class="payment-name">Bank Transfer</div>
+        <div class="payment-sub">Direct NUBAN transfer</div>
+      </div>
+      <div class="payment-card">
+        <div class="payment-icon">📲</div>
+        <div class="payment-name">USSD Code</div>
+        <div class="payment-sub">No internet needed</div>
+      </div>
+      <div class="payment-card">
+        <div class="payment-icon">📱</div>
+        <div class="payment-name">Mobile Money</div>
+        <div class="payment-sub">Opay, PalmPay, Kuda</div>
+      </div>
+      <div class="payment-card">
+        <div class="payment-icon">💸</div>
+        <div class="payment-name">Paystack</div>
+        <div class="payment-sub">Fast card processing</div>
+      </div>
+      <div class="payment-card">
+        <div class="payment-icon">🔐</div>
+        <div class="payment-name">Escrow Payment</div>
+        <div class="payment-sub">Pay on delivery confirmed</div>
+      </div>
+      <div class="payment-card">
+        <div class="payment-icon">📑</div>
+        <div class="payment-name">Instalment Plan</div>
+        <div class="payment-sub">Buy now, pay later</div>
+      </div>
+      <div class="payment-card">
+        <div class="payment-icon">🤝</div>
+        <div class="payment-name">Cash on Delivery</div>
+        <div class="payment-sub">Pay when you receive</div>
+      </div>
+    </div>
+    <div class="text-center mt-40 reveal">
+      <div style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:var(--radius);padding:28px;max-width:640px;margin:0 auto;">
+        <div style="font-size:2rem;margin-bottom:12px;">🔒</div>
+        <h4 style="color:#fff;font-size:1.1rem;margin-bottom:8px;">Buyer Protection Guarantee</h4>
+        <p style="color:rgba(255,255,255,.65);font-size:.92rem;line-height:1.75;">
+          Your money is held securely until you confirm receipt. If your order doesn't arrive or doesn't match the description, you get a full refund — no questions asked.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ DELIVERY & PICKUP ═══════════════════════ -->
+<section class="section" id="delivery" style="background:var(--bg-alt);">
+  <div class="container">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-emerald mb-12">🚚 Delivery &amp; Pickup</span>
+      <h2 class="display-3">Get It Your Way</h2>
+      <div class="divider"></div>
+      <p class="lead">Choose home delivery or market pickup — both are fast, tracked and fully insured.</p>
+    </div>
+    <div class="grid-2 reveal" style="gap:32px;max-width:900px;margin:0 auto;">
+      <div class="card" style="border-top:4px solid var(--orange);">
+        <div class="card-body">
+          <div style="font-size:3rem;margin-bottom:20px;">🚚</div>
+          <h3 style="font-size:1.3rem;color:var(--navy);margin-bottom:12px;">Home Delivery</h3>
+          <p style="color:var(--text-soft);font-size:.92rem;line-height:1.75;margin-bottom:20px;">
+            Order from your phone and receive your goods at your doorstep. Our trained riders handle your products with care and deliver on time.
+          </p>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:24px;">
+            <li style="display:flex;gap:10px;font-size:.88rem;color:var(--text-soft);"><span style="color:var(--emerald);font-weight:700;">✓</span> Same-day delivery within Lagos</li>
+            <li style="display:flex;gap:10px;font-size:.88rem;color:var(--text-soft);"><span style="color:var(--emerald);font-weight:700;">✓</span> Next-day delivery to other states</li>
+            <li style="display:flex;gap:10px;font-size:.88rem;color:var(--text-soft);"><span style="color:var(--emerald);font-weight:700;">✓</span> Real-time order tracking</li>
+            <li style="display:flex;gap:10px;font-size:.88rem;color:var(--text-soft);"><span style="color:var(--emerald);font-weight:700;">✓</span> Free delivery on orders above ₦10,000</li>
+            <li style="display:flex;gap:10px;font-size:.88rem;color:var(--text-soft);"><span style="color:var(--emerald);font-weight:700;">✓</span> Insured shipment on all orders</li>
+          </ul>
+          <div class="alert alert-gold" style="margin-bottom:0;">
+            🚀 Average delivery time: <strong>2–4 hours</strong> within Oshodi/Lagos
+          </div>
+        </div>
+      </div>
+      <div class="card" style="border-top:4px solid var(--emerald);">
+        <div class="card-body">
+          <div style="font-size:3rem;margin-bottom:20px;">🏪</div>
+          <h3 style="font-size:1.3rem;color:var(--navy);margin-bottom:12px;">Market Pickup</h3>
+          <p style="color:var(--text-soft);font-size:.92rem;line-height:1.75;margin-bottom:20px;">
+            Order online, then pick up at our Arena Market collection points. Skip the queue, your order is pre-packed and waiting when you arrive.
+          </p>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:24px;">
+            <li style="display:flex;gap:10px;font-size:.88rem;color:var(--text-soft);"><span style="color:var(--emerald);font-weight:700;">✓</span> Ready within 30 minutes of order</li>
+            <li style="display:flex;gap:10px;font-size:.88rem;color:var(--text-soft);"><span style="color:var(--emerald);font-weight:700;">✓</span> 3 convenient pickup points in Oshodi</li>
+            <li style="display:flex;gap:10px;font-size:.88rem;color:var(--text-soft);"><span style="color:var(--emerald);font-weight:700;">✓</span> No delivery fee — save more</li>
+            <li style="display:flex;gap:10px;font-size:.88rem;color:var(--text-soft);"><span style="color:var(--emerald);font-weight:700;">✓</span> QR code collection — fast and secure</li>
+            <li style="display:flex;gap:10px;font-size:.88rem;color:var(--text-soft);"><span style="color:var(--emerald);font-weight:700;">✓</span> Open 6am – 10pm daily</li>
+          </ul>
+          <div class="alert alert-success" style="margin-bottom:0;">
+            📍 <strong>Pickup Points:</strong> Oshodi Underbridge · Arena Bus Stop · Isale Oshodi
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ SERVICES ═════════════════════════════════ -->
+<section class="section" id="services" style="background:var(--bg);">
+  <div class="container">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-navy mb-12">⚙ Our Services</span>
+      <h2 class="display-3">More Than Just Shopping</h2>
+      <div class="divider"></div>
+      <p class="lead">Arena Market Oshodi goes beyond transactions — we offer a complete marketplace ecosystem for buyers and sellers alike.</p>
+    </div>
+    <div class="grid-3 reveal">
+      <div class="service-card">
+        <div class="service-icon" style="background:rgba(233,69,96,.12);">🛡</div>
+        <div class="service-title">Buyer Protection</div>
+        <div class="service-desc">Every purchase is protected by our escrow system. Your money only releases to sellers after you confirm receipt and satisfaction.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon" style="background:rgba(0,184,148,.12);">✅</div>
+        <div class="service-title">Verified Sellers</div>
+        <div class="service-desc">All sellers undergo KYC verification and product quality checks before listing. Shop with confidence — every seller is accountable.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon" style="background:rgba(9,132,227,.12);">📦</div>
+        <div class="service-title">Order Tracking</div>
+        <div class="service-desc">Track every order in real-time from placement to delivery. Get SMS and push notifications at every step of the journey.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon" style="background:rgba(245,166,35,.14);">💬</div>
+        <div class="service-title">24/7 Customer Support</div>
+        <div class="service-desc">Our support team is available round the clock via WhatsApp, live chat and phone. Issues resolved within 30 minutes guaranteed.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon" style="background:rgba(108,92,231,.12);">🏪</div>
+        <div class="service-title">Seller Storefront</div>
+        <div class="service-desc">Sellers get a branded digital storefront, product analytics dashboard, inventory management and automated order notifications.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon" style="background:rgba(225,112,85,.12);">🔄</div>
+        <div class="service-title">Easy Returns</div>
+        <div class="service-desc">Not satisfied? Raise a return within 24 hours. We pick up, inspect and process your refund within 48 hours — no hassle.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ STATS STRIP ══════════════════════════════ -->
+<div class="stats-strip">
+  <div class="container">
+    <div class="grid-4 reveal">
+      <div class="stats-strip-stat">
+        <div class="strip-num" style="color:var(--orange);"><span data-counter="25000">0</span>+</div>
+        <div class="strip-label">Products Listed</div>
+      </div>
+      <div class="stats-strip-stat">
+        <div class="strip-num" style="color:var(--gold);"><span data-counter="12000">0</span>+</div>
+        <div class="strip-label">Happy Buyers</div>
+      </div>
+      <div class="stats-strip-stat">
+        <div class="strip-num" style="color:var(--orange);"><span data-counter="500">0</span>+</div>
+        <div class="strip-label">Verified Sellers</div>
+      </div>
+      <div class="stats-strip-stat">
+        <div class="strip-num" style="color:var(--gold);">8</div>
+        <div class="strip-label">Market Sections</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ TESTIMONIALS ════════════════════════════ -->
+<section class="section" style="background:var(--bg-alt);">
+  <div class="container">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-gold mb-12">⭐ Customer Stories</span>
+      <h2 class="display-3">What Our Shoppers Say</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="grid-3 reveal">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"I ordered fresh tomatoes and peppers at 7am and they arrived by 9am. Still farm-fresh! Arena Market has completely changed how I shop for groceries in Lagos."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" style="background:linear-gradient(135deg,var(--orange),var(--orange-mid));">B</div>
+          <div><div class="testimonial-name">Bimpe Adeyemi</div><div class="testimonial-role">Caterer · Oshodi</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Got a Tecno phone and a pair of Nike-style sneakers in the same order. Both arrived authentic and the price was 30% cheaper than Jumia. This is the future of Oshodi market!"</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" style="background:linear-gradient(135deg,var(--teal),#0369a1);">C</div>
+          <div><div class="testimonial-name">Chukwuemeka Obi</div><div class="testimonial-role">Tech Enthusiast · Ikeja</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"The market pickup option is genius. I order during lunch break and collect everything on my way home. No queues, no stress — and the buyer protection means I never lose money."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" style="background:linear-gradient(135deg,var(--emerald),#007a62);">F</div>
+          <div><div class="testimonial-name">Fatimah Suleiman</div><div class="testimonial-role">Civil Servant · Mushin</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CTA ═══════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="cta-band reveal">
+      <span class="badge badge-gold mb-16">🏪 Arena Market Oshodi</span>
+      <h2 class="display-3" style="color:#fff;font-size:clamp(1.9rem,3.2vw,2.8rem);">
+        Start Shopping the Smart Way
+      </h2>
+      <p>Join 12,000+ satisfied shoppers who've discovered the new Oshodi market experience — fully digital, fully secure.</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <a href="signup.html" class="btn btn-green btn-lg">Create Free Account</a>
+        <a href="login.html"  class="btn btn-outline-white btn-lg">Sign In</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CONTACT ══════════════════════════════════ -->
+<section class="section-sm" id="contact" style="background:var(--bg-alt);">
+  <div class="container container-sm">
+    <div class="section-title text-center reveal">
+      <span class="badge badge-navy mb-12">📬 Get in Touch</span>
+      <h2 class="display-4">Contact Our Team</h2>
+      <p>Questions, seller inquiries, or bulk orders? We're here to help — 24/7.</p>
+    </div>
+    <div class="card reveal">
+      <div class="card-body">
+        <form id="contactForm">
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label">First Name <span class="req">*</span></label>
+              <input type="text" name="firstName" class="form-control" placeholder="Amaka"
+                data-validate="required" data-label="First Name"/>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Last Name <span class="req">*</span></label>
+              <input type="text" name="lastName" class="form-control" placeholder="Obi"
+                data-validate="required" data-label="Last Name"/>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label">Email <span class="req">*</span></label>
+              <input type="email" name="email" class="form-control" placeholder="amaka@example.com"
+                data-validate="required|email" data-label="Email"/>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone</label>
+              <input type="tel" name="phone" class="form-control" placeholder="080 0000 0000"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Subject <span class="req">*</span></label>
+            <select name="subject" class="form-control form-select" data-validate="required" data-label="Subject">
+              <option value="">Select topic…</option>
+              <option>Order / Delivery Issue</option>
+              <option>Become a Seller</option>
+              <option>Bulk / Wholesale Inquiry</option>
+              <option>Payment Problem</option>
+              <option>Return / Refund</option>
+              <option>Partnership Inquiry</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Message <span class="req">*</span></label>
+            <textarea name="message" class="form-control" rows="4"
+              placeholder="Tell us about your inquiry…"
+              data-validate="required" data-label="Message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-green w-full">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="navbar-brand" style="margin-bottom:16px;">
+          <div class="navbar-logo">🏪</div>
+          <span class="navbar-name" style="color:#fff;">Arena Market <span>Oshodi</span><small>Oshodi's Finest Digital Market</small></span>
+        </div>
+        <p class="footer-desc">Oshodi's premier digital marketplace — bringing the full energy and variety of Oshodi market to your smartphone. Shop fresh, shop smart, shop safe.</p>
+        <div class="footer-social">
+          <a href="#" title="Facebook">f</a>
+          <a href="#" title="Instagram">📷</a>
+          <a href="#" title="WhatsApp">💬</a>
+          <a href="#" title="X / Twitter">𝕏</a>
+          <a href="#" title="TikTok">🎵</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-heading">Market Sections</div>
+        <ul class="footer-links">
+          <li><a href="#shoes-section">👟 Shoes</a></li>
+          <li><a href="#clothes-section">👗 Clothes</a></li>
+          <li><a href="#electronics-section">📱 Electronics</a></li>
+          <li><a href="#veggies-section">🥦 Vegetables &amp; Peppers</a></li>
+          <li><a href="#fruits-section">🍎 Fruits</a></li>
+          <li><a href="#abateur-section">🥩 Abattoir</a></li>
+          <li><a href="#kids-section">🧸 Kids Materials</a></li>
+          <li><a href="#others-section">🛍 Other Necessities</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Company</div>
+        <ul class="footer-links">
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#delivery">Delivery &amp; Pickup</a></li>
+          <li><a href="#payment">Payment Options</a></li>
+          <li><a href="signup.html">Create Account</a></li>
+          <li><a href="dashboard.html">My Dashboard</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Support</div>
+        <ul class="footer-links">
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#">Help Centre</a></li>
+          <li><a href="#">Seller Portal</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">NDPR Compliance</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Arena Market Oshodi. All rights reserved. Made with ❤️ for Lagos.</span>
+      <span>🔒 SSL Secured · NDPR Compliant · Escrow Protected Payments</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/app.js"></script>
+<script src="js/supabase.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  // Contact form
+  const form = document.getElementById('contactForm');
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const result = FormValidator.validate(form);
+    if (!result.isValid) { FormValidator.showErrors(form, result.errors); return; }
+    const btn = form.querySelector('button[type="submit"]');
+    btn.textContent = 'Sending…'; btn.disabled = true;
+    try {
+      const fd = new FormData(form);
+      await ContactService.send({
+        firstName: fd.get('firstName'), lastName: fd.get('lastName'),
+        email: fd.get('email'), subject: fd.get('subject'), message: fd.get('message')
+      });
+      window._toast.show('Message sent! We will reply within 24 hours.', 'success');
+      form.reset();
+    } catch (err) {
+      window._toast.show('Could not send message. Please try again.', 'error');
+    } finally {
+      btn.textContent = 'Send Message →'; btn.disabled = false;
+    }
+  });
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href').slice(1);
+      const el = document.getElementById(id);
+      if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  });
+
+  // Section tabs
+  document.querySelectorAll('.section-tab').forEach(tab => {
+    tab.addEventListener('click', function() {
+      this.closest('.section-tabs')?.querySelectorAll('.section-tab').forEach(t => t.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+
+  // Payment card selection
+  document.querySelectorAll('.payment-card').forEach(card => {
+    card.addEventListener('click', function() {
+      document.querySelectorAll('.payment-card').forEach(c => c.classList.remove('active'));
+      this.classList.add('active');
+      window._toast.show(this.querySelector('.payment-name').textContent + ' selected as payment method', 'success', 2000);
+    });
+  });
+});
+
+function scrollToSection(id) {
+  document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+}
+
+function toggleWishlist(btn) {
+  const isLiked = btn.textContent === '❤️';
+  btn.textContent = isLiked ? '🤍' : '❤️';
+  window._toast.show(isLiked ? 'Removed from wishlist' : 'Added to wishlist ❤️', isLiked ? 'info' : 'success', 2000);
+}
+
+let cartItems = JSON.parse(localStorage.getItem('arena_market_cart_v2') || '[]');
+function addToCart(name, price, section) {
+  const existing = cartItems.find(i => i.name === name);
+  if (existing) { existing.qty = (existing.qty || 1) + 1; }
+  else { cartItems.push({ name, price, section, qty: 1 }); }
+  localStorage.setItem('arena_market_cart_v2', JSON.stringify(cartItems));
+  const cnt = cartItems.reduce((s, i) => s + (i.qty || 1), 0);
+  document.getElementById('cartCount').textContent = cnt;
+  window._toast.show(name + ' added to cart 🛒', 'success');
+}
+// Restore cart count
+const _savedCart = JSON.parse(localStorage.getItem('arena_market_cart_v2') || '[]');
+const _cnt = _savedCart.reduce((s, i) => s + (i.qty || 1), 0);
+document.addEventListener('DOMContentLoaded', () => {
+  const el = document.getElementById('cartCount');
+  if (el) el.textContent = _cnt;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+/* ============================================================
+   ARENA MARKET OSHODI — Security Page CSS  v2.0
+   ============================================================ */
+
+.security-root {
+  min-height: 100vh; background: var(--bg-alt);
+  display: flex; align-items: center; justify-content: center;
+  padding: 88px 24px 40px;
+}
+
+.security-card {
+  background: #fff; border: 1.5px solid var(--border);
+  border-radius: var(--radius-xl); width: 100%; max-width: 520px;
+  box-shadow: var(--shadow-xl); overflow: hidden;
+}
+
+.security-card-header {
+  background: linear-gradient(135deg, var(--ink), var(--ink-light));
+  padding: 36px 36px 28px; text-align: center; position: relative; overflow: hidden;
+}
+.security-card-header::before {
+  content: ''; position: absolute; inset: 0;
+  background-image: linear-gradient(rgba(0,166,81,.06) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(0,166,81,.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.security-icon-wrap { position: relative; z-index: 1; }
+.security-icon {
+  font-size: 3rem; margin: 0 auto 12px;
+  width: 72px; height: 72px; border-radius: 50%;
+  background: rgba(255,255,255,.1); display: flex; align-items: center; justify-content: center;
+}
+.security-card-header h2 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; color: #fff; margin-bottom: 6px; }
+.security-card-header p  { font-size: .87rem; color: rgba(255,255,255,.6); max-width: 340px; margin: 0 auto; line-height: 1.7; }
+
+.security-card-body { padding: 32px 36px; }
+
+/* method selector */
+.security-methods { display: grid; grid-template-columns: repeat(4,1fr); gap: 8px; margin: 12px 0 20px; }
+.security-method {
+  border: 2px solid var(--border); border-radius: var(--radius-sm); padding: 14px 8px;
+  text-align: center; cursor: pointer; transition: all .18s;
+}
+.security-method:hover, .security-method.active { border-color: var(--green); background: var(--green-pale); }
+.security-method-icon  { font-size: 1.5rem; margin-bottom: 5px; }
+.security-method-label { font-size: .78rem; font-weight: 800; color: var(--ink); }
+.security-method-sub   { font-size: .68rem; color: var(--text-muted); margin-top: 2px; }
+
+/* trusted device */
+.security-trusted-device {
+  display: flex; align-items: flex-start; gap: 10px; cursor: pointer;
+  padding: 12px 14px; background: var(--bg-alt); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); margin: 16px 0 24px; font-size: .87rem;
+}
+
+/* OTP */
+.otp-label { display: block; font-size: .85rem; font-weight: 700; color: var(--text); margin-bottom: 14px; }
+.otp-row { display: flex; justify-content: center; gap: 10px; margin: 16px 0 20px; }
+.otp-input {
+  width: 50px; height: 58px; text-align: center; font-size: 1.5rem; font-weight: 800;
+  border: 2px solid var(--border); border-radius: var(--radius-sm);
+  background: var(--bg-alt); color: var(--ink); outline: none;
+  transition: all .18s; font-family: var(--font-display);
+}
+.otp-input:focus { border-color: var(--green); box-shadow: 0 0 0 4px rgba(0,166,81,.12); background: #fff; }
+.otp-input.filled { border-color: var(--green); background: var(--green-pale); }
+.otp-input.error-state { border-color: var(--red); background: var(--red-pale); animation: shake .4s ease; }
+
+@keyframes shake {
+  0%,100%{ transform: translateX(0); }
+  25%{ transform: translateX(-6px); }
+  75%{ transform: translateX(6px); }
+}
+
+.otp-resend { text-align: center; font-size: .82rem; color: var(--text-muted); margin-bottom: 20px; }
+.otp-timer  { color: var(--green-dark); font-weight: 700; margin-left: 6px; }
+#resendLink { color: var(--green-dark); font-weight: 700; cursor: pointer; margin-left: 6px; }
+
+/* tips */
+.security-tips { margin-top: 24px; border-top: 1px solid var(--border-light); padding-top: 20px; }
+.security-tips h4 { font-size: .85rem; font-weight: 800; color: var(--text); margin-bottom: 12px; }
+.security-tip-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: .8rem; color: var(--text-muted); line-height: 1.65; margin-bottom: 8px;
+}
+.security-tip-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); flex-shrink: 0; margin-top: 6px; }

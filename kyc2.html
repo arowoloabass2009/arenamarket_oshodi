@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Profile Setup · Step 2 — Arena Market Oshodi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet"/>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link rel="stylesheet" href="css/kyc.css"/>
+</head>
+<body class="kyc-root">
+
+<nav class="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="navbar-brand">
+      <div class="navbar-logo">🏪</div>
+      <span class="navbar-name">Arena Market <span>Oshodi</span><small>Profile Setup</small></span>
+    </a>
+    <ul class="navbar-nav"><li><a href="index.html" class="nav-link">Home</a></li></ul>
+    <div class="navbar-actions">
+      <a href="kyc1.html" class="btn btn-outline btn-sm">← Step 1</a>
+      <button class="btn btn-primary btn-sm" onclick="SupabaseAuth.signOut()">Sign Out</button>
+    </div>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <span class="badge badge-green mb-16">🛒 Step 2 of 2 — Shopping Preferences &amp; Final Review</span>
+    <h1 class="display-2">Almost There!</h1>
+    <p class="lead">Tell us your shopping preferences and review your details — then your personalised market dashboard goes live instantly.</p>
+  </div>
+</div>
+
+<div class="kyc-layout container">
+
+  <!-- Sidebar -->
+  <aside class="kyc-sidebar">
+    <div class="kyc-progress-card">
+      <h3>Setup Progress</h3>
+      <div class="kyc-overall-row">
+        <div class="progress-track" style="flex:1;"><div class="progress-fill" id="kycProgress" style="width:60%;"></div></div>
+        <span class="kyc-overall-pct" id="kycPct">60%</span>
+      </div>
+      <div class="kyc-steps-list">
+        <div class="kyc-step-item"><div class="kyc-step-dot done" id="kdot-1">✓</div><div><div class="kyc-step-title">Personal Details</div><div class="kyc-step-sub">Completed ✓</div></div></div>
+        <div class="kyc-step-item"><div class="kyc-step-dot done" id="kdot-2">✓</div><div><div class="kyc-step-title">Delivery Address</div><div class="kyc-step-sub">Completed ✓</div></div></div>
+        <div class="kyc-step-item"><div class="kyc-step-dot done" id="kdot-3">✓</div><div><div class="kyc-step-title">Identity Document</div><div class="kyc-step-sub">Completed ✓</div></div></div>
+        <div class="kyc-step-item"><div class="kyc-step-dot active" id="kdot-4">4</div><div><div class="kyc-step-title">Shopping Preferences</div><div class="kyc-step-sub">Favourite sections &amp; budget</div></div></div>
+        <div class="kyc-step-item"><div class="kyc-step-dot pending" id="kdot-5">5</div><div><div class="kyc-step-title">Review &amp; Activate</div><div class="kyc-step-sub">Final confirmation</div></div></div>
+      </div>
+    </div>
+    <div class="kyc-info-card">
+      <h4>🎉 Almost Done!</h4>
+      <p>Complete this step to unlock your full personalised dashboard — curated market feed, exclusive member pricing, and priority pickup slots.</p>
+      <div class="kyc-security-badges">
+        <span>🛒 Personalised</span><span>💎 Member Prices</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="kyc-main">
+
+    <!-- Section 4: Shopping Preferences -->
+    <div class="kyc-section active" id="kyc-section-4">
+      <div class="kyc-section-header">
+        <div class="kyc-section-num">04</div>
+        <div>
+          <h2>Shopping Preferences</h2>
+          <p>Help us personalise your market feed. Select the sections you shop most and your usual spending range.</p>
+        </div>
+      </div>
+      <div class="kyc-form-card">
+        <form id="kycForm4">
+
+          <div class="form-group">
+            <label class="form-label">Favourite Market Sections (select all that apply) <span class="req">*</span></label>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:10px;">
+              <label class="doc-type-card" onclick="this.classList.toggle('selected')">
+                <div class="doc-type-inner"><span>👟</span><strong>Shoes</strong><small>Footwear</small></div>
+              </label>
+              <label class="doc-type-card" onclick="this.classList.toggle('selected')">
+                <div class="doc-type-inner"><span>👗</span><strong>Clothes</strong><small>Fashion</small></div>
+              </label>
+              <label class="doc-type-card" onclick="this.classList.toggle('selected')">
+                <div class="doc-type-inner"><span>📱</span><strong>Electronics</strong><small>Gadgets</small></div>
+              </label>
+              <label class="doc-type-card" onclick="this.classList.toggle('selected')">
+                <div class="doc-type-inner"><span>🥦</span><strong>Vegetables</strong><small>Fresh produce</small></div>
+              </label>
+              <label class="doc-type-card" onclick="this.classList.toggle('selected')">
+                <div class="doc-type-inner"><span>🍎</span><strong>Fruits</strong><small>Fresh fruits</small></div>
+              </label>
+              <label class="doc-type-card" onclick="this.classList.toggle('selected')">
+                <div class="doc-type-inner"><span>🥩</span><strong>Abattoir</strong><small>Meat &amp; poultry</small></div>
+              </label>
+              <label class="doc-type-card" onclick="this.classList.toggle('selected')">
+                <div class="doc-type-inner"><span>🧸</span><strong>Kids</strong><small>Children</small></div>
+              </label>
+              <label class="doc-type-card" onclick="this.classList.toggle('selected')">
+                <div class="doc-type-inner"><span>🛍</span><strong>Others</strong><small>Necessities</small></div>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Shopping Frequency</label>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:8px;">
+              <label class="doc-type-card" onclick="selectFreq(this,'daily')">
+                <input type="radio" name="shopFreq" value="daily" style="display:none;"/>
+                <div class="doc-type-inner"><span>📅</span><strong>Daily</strong><small>Every day</small></div>
+              </label>
+              <label class="doc-type-card" onclick="selectFreq(this,'weekly')">
+                <input type="radio" name="shopFreq" value="weekly" style="display:none;"/>
+                <div class="doc-type-inner"><span>🗓</span><strong>Weekly</strong><small>Few times/week</small></div>
+              </label>
+              <label class="doc-type-card" onclick="selectFreq(this,'monthly')">
+                <input type="radio" name="shopFreq" value="monthly" style="display:none;"/>
+                <div class="doc-type-inner"><span>📆</span><strong>Monthly</strong><small>Monthly bulk</small></div>
+              </label>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label">Preferred Payment Method</label>
+              <select name="preferredPayment" class="form-control form-select">
+                <option value="">Select…</option>
+                <option>Card Payment (Debit/Credit)</option>
+                <option>Bank Transfer</option>
+                <option>USSD Code</option>
+                <option>Mobile Money (Opay/PalmPay)</option>
+                <option>Cash on Delivery</option>
+                <option>Escrow / Pay on Delivery</option>
+                <option>Instalment Plan</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Preferred Delivery Method</label>
+              <select name="preferredDelivery" class="form-control form-select">
+                <option value="">Select…</option>
+                <option>Home Delivery</option>
+                <option>Market Pickup (Oshodi Underbridge)</option>
+                <option>Market Pickup (Arena Bus Stop)</option>
+                <option>Market Pickup (Isale Oshodi)</option>
+                <option>Either — choose at checkout</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Monthly Shopping Budget (optional)</label>
+            <select name="monthlyBudget" class="form-control form-select">
+              <option value="">Prefer not to say</option>
+              <option>Under ₦10,000</option>
+              <option>₦10,000 – ₦50,000</option>
+              <option>₦50,000 – ₦150,000</option>
+              <option>₦150,000 – ₦500,000</option>
+              <option>Above ₦500,000</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Are you a seller or planning to sell on Arena Market?</label>
+            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:8px;">
+              <label class="doc-type-card" onclick="selectSeller(this,'yes')">
+                <input type="radio" name="isSeller" value="yes" style="display:none;"/>
+                <div class="doc-type-inner"><span>✅</span><strong>Yes</strong><small>Active seller</small></div>
+              </label>
+              <label class="doc-type-card" onclick="selectSeller(this,'planning')">
+                <input type="radio" name="isSeller" value="planning" style="display:none;"/>
+                <div class="doc-type-inner"><span>🤔</span><strong>Planning</strong><small>Considering it</small></div>
+              </label>
+              <label class="doc-type-card" onclick="selectSeller(this,'no')">
+                <input type="radio" name="isSeller" value="no" style="display:none;"/>
+                <div class="doc-type-inner"><span>🛒</span><strong>Buyer Only</strong><small>Just shopping</small></div>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">How did you hear about Arena Market Oshodi?</label>
+            <select name="discoverySource" class="form-control form-select">
+              <option value="">Select…</option>
+              <option>Instagram / TikTok</option>
+              <option>Facebook</option>
+              <option>Friend / Family Referral</option>
+              <option>Google Search</option>
+              <option>WhatsApp</option>
+              <option>Roadside Banner / Poster</option>
+              <option>Radio / TV</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Any special notes or requests?</label>
+            <textarea name="specialNotes" class="form-control" rows="3"
+              placeholder="Allergies, accessibility needs, bulk order requirements, specific products you want…"></textarea>
+          </div>
+
+          <div class="kyc-nav">
+            <button type="button" class="btn btn-outline" onclick="prevSection2(4)">← Back</button>
+            <button type="button" class="btn btn-green" onclick="nextSection2(4)">Review &amp; Finish →</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Section 5: Review & Submit -->
+    <div class="kyc-section" id="kyc-section-5">
+      <div class="kyc-section-header">
+        <div class="kyc-section-num">05</div>
+        <div>
+          <h2>Review &amp; Activate Account</h2>
+          <p>Review your information and submit. Our team verifies profiles within 1–2 business hours. You'll receive SMS and email confirmation.</p>
+        </div>
+      </div>
+      <div class="kyc-form-card">
+
+        <div class="kyc-review-grid">
+          <div class="review-block">
+            <div class="review-block-header"><h4>👤 Personal Details</h4><a href="kyc1.html" class="btn btn-xs btn-outline">Edit</a></div>
+            <div class="review-pairs">
+              <div class="review-pair"><span>Full Name</span><strong id="rv-name">—</strong></div>
+              <div class="review-pair"><span>Date of Birth</span><strong id="rv-dob">—</strong></div>
+              <div class="review-pair"><span>Phone</span><strong id="rv-phone">—</strong></div>
+              <div class="review-pair"><span>State of Origin</span><strong id="rv-state">—</strong></div>
+            </div>
+          </div>
+          <div class="review-block">
+            <div class="review-block-header"><h4>📦 Delivery Profile</h4><a href="kyc1.html" class="btn btn-xs btn-outline">Edit</a></div>
+            <div class="review-pairs">
+              <div class="review-pair"><span>Delivery State</span><strong id="rv-dstate">—</strong></div>
+              <div class="review-pair"><span>City</span><strong id="rv-dcity">—</strong></div>
+              <div class="review-pair"><span>Delivery Method</span><strong id="rv-dtype">—</strong></div>
+              <div class="review-pair"><span>Account Type</span><strong id="rv-atype">—</strong></div>
+            </div>
+          </div>
+          <div class="review-block">
+            <div class="review-block-header"><h4>🪪 Identity</h4><a href="kyc1.html" class="btn btn-xs btn-outline">Edit</a></div>
+            <div class="review-pairs">
+              <div class="review-pair"><span>Document Type</span><strong id="rv-idtype">—</strong></div>
+              <div class="review-pair"><span>Document #</span><strong id="rv-idnum">—</strong></div>
+              <div class="review-pair"><span>Upload Status</span><strong id="rv-idfront">Pending</strong></div>
+            </div>
+          </div>
+          <div class="review-block">
+            <div class="review-block-header"><h4>🛒 Preferences</h4></div>
+            <div class="review-pairs">
+              <div class="review-pair"><span>Payment Method</span><strong id="rv-payment">—</strong></div>
+              <div class="review-pair"><span>Delivery Pref.</span><strong id="rv-delivery">—</strong></div>
+              <div class="review-pair"><span>Monthly Budget</span><strong id="rv-budget">—</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="check-label">
+            <input type="checkbox" id="finalTerms"/>
+            <span>I confirm all information provided is accurate and true. I agree to the
+              <a href="terms.html" style="color:var(--orange-mid);font-weight:700;">Terms &amp; Conditions</a>,
+              <a href="#" style="color:var(--orange-mid);font-weight:700;">Privacy Policy</a> and
+              consent to identity verification processing under NDPR.</span>
+          </label>
+        </div>
+        <div class="form-group">
+          <label class="check-label">
+            <input type="checkbox" id="marketingConsent"/>
+            <span>I'd like to receive market deals, new arrivals and flash sale alerts via email and SMS.</span>
+          </label>
+        </div>
+
+        <div class="alert alert-gold" style="margin-bottom:24px;">
+          🕐 <strong>Verification Time:</strong> Your profile will be reviewed within 1–2 business hours. You'll receive confirmation once approved.
+        </div>
+
+        <div class="kyc-nav">
+          <button type="button" class="btn btn-outline" onclick="prevSection2(5)">← Back</button>
+          <button type="button" class="btn btn-green btn-lg" id="submitBtn" onclick="submitKYC()">
+            🎉 Activate My Account →
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Success State -->
+    <div class="kyc-section" id="kyc-section-success">
+      <div class="kyc-form-card">
+        <div class="kyc-success-wrap">
+          <div class="kyc-success-icon">🎉</div>
+          <h2>Account Activated!</h2>
+          <p>Your profile has been submitted for verification. Our team will review it within 1–2 business hours. You'll receive an SMS and email once approved.</p>
+          <div class="kyc-success-timeline">
+            <div class="kyc-timeline-step done"><div class="kyc-timeline-dot">✓</div><div class="kyc-timeline-lbl">Profile Submitted</div></div>
+            <div class="kyc-timeline-step"><div class="kyc-timeline-dot">👀</div><div class="kyc-timeline-lbl">Under Review</div></div>
+            <div class="kyc-timeline-step"><div class="kyc-timeline-dot">✅</div><div class="kyc-timeline-lbl">Verified</div></div>
+            <div class="kyc-timeline-step"><div class="kyc-timeline-dot">🛒</div><div class="kyc-timeline-lbl">Shopping Unlocked</div></div>
+          </div>
+          <p style="font-size:.92rem;color:var(--text-soft);">While we verify your account, you can browse all sections and add items to your wishlist.</p>
+          <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:32px;">
+            <a href="dashboard.html" class="btn btn-green btn-lg">Go to My Dashboard →</a>
+            <a href="index.html" class="btn btn-outline btn-lg">Browse Market</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<footer class="footer" style="margin-top:80px;">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 Arena Market Oshodi. All rights reserved.</span>
+      <span>🔒 All data encrypted and stored securely · NDPR Compliant</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/app.js"></script>
+<script src="js/supabase.js"></script>
+<script>
+let currentSec2 = 4;
+const kycData2  = {};
+
+document.addEventListener('DOMContentLoaded', async () => {
+  await SupabaseAuth.requireAuth('login.html');
+  try {
+    const existing = await KYCService.getMine();
+    if (existing) {
+      const s = v => v || '—';
+      document.getElementById('rv-name').textContent    = s((existing.first_name || '') + ' ' + (existing.last_name || ''));
+      document.getElementById('rv-dob').textContent     = s(existing.date_of_birth);
+      document.getElementById('rv-phone').textContent   = s(existing.phone);
+      document.getElementById('rv-state').textContent   = s(existing.state_of_origin);
+      document.getElementById('rv-dstate').textContent  = s(existing.delivery_state);
+      document.getElementById('rv-dcity').textContent   = s(existing.delivery_city);
+      document.getElementById('rv-dtype').textContent   = s(existing.delivery_type);
+      document.getElementById('rv-atype').textContent   = s(existing.account_type);
+      document.getElementById('rv-idtype').textContent  = s(existing.id_type);
+      document.getElementById('rv-idnum').textContent   = s(existing.id_number);
+      document.getElementById('rv-idfront').textContent = existing.id_front_url ? 'Uploaded ✓' : 'Pending';
+    }
+  } catch(e) {}
+});
+
+function nextSection2(current) {
+  const form = document.getElementById('kycForm' + current);
+  if (form) new FormData(form).forEach((v, k) => kycData2[k] = v);
+  if (current === 4) {
+    document.getElementById('rv-payment').textContent  = document.querySelector('[name="preferredPayment"]')?.value || '—';
+    document.getElementById('rv-delivery').textContent = document.querySelector('[name="preferredDelivery"]')?.value || '—';
+    document.getElementById('rv-budget').textContent   = document.querySelector('[name="monthlyBudget"]')?.value || '—';
+  }
+  document.getElementById('kyc-section-' + current).classList.remove('active');
+  document.getElementById('kyc-section-' + (current + 1)).classList.add('active');
+  currentSec2 = current + 1;
+  updateProgress2();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function prevSection2(current) {
+  document.getElementById('kyc-section-' + current).classList.remove('active');
+  if (current === 4) { window.location.href = 'kyc1.html'; return; }
+  document.getElementById('kyc-section-' + (current - 1)).classList.add('active');
+  currentSec2 = current - 1;
+  updateProgress2();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function updateProgress2() {
+  const pct = Math.round((currentSec2 / 5) * 100);
+  document.getElementById('kycProgress').style.width = pct + '%';
+  document.getElementById('kycPct').textContent = pct + '%';
+  [4, 5].forEach(i => {
+    const dot = document.getElementById('kdot-' + i);
+    if (!dot) return;
+    if (i < currentSec2)        { dot.className = 'kyc-step-dot done';    dot.textContent = '✓'; }
+    else if (i === currentSec2) { dot.className = 'kyc-step-dot active';  dot.textContent = i; }
+    else                        { dot.className = 'kyc-step-dot pending'; dot.textContent = i; }
+  });
+}
+
+async function submitKYC() {
+  if (!document.getElementById('finalTerms').checked) {
+    window._toast.show('Please confirm the terms and accuracy of your information.', 'error'); return;
+  }
+  const btn = document.getElementById('submitBtn');
+  btn.textContent = 'Submitting…'; btn.disabled = true;
+  const form4 = document.getElementById('kycForm4');
+  if (form4) new FormData(form4).forEach((v, k) => kycData2[k] = v);
+  const payload = {
+    preferred_payment:  kycData2.preferredPayment  || null,
+    preferred_delivery: kycData2.preferredDelivery || null,
+    monthly_budget:     kycData2.monthlyBudget     || null,
+    is_seller:          kycData2.isSeller          || null,
+    discovery_source:   kycData2.discoverySource   || null,
+    special_notes:      kycData2.specialNotes      || null,
+    marketing_consent:  document.getElementById('marketingConsent').checked,
+  };
+  try {
+    await KYCService.submit(payload);
+    window._toast.show('Profile submitted! Welcome to Arena Market Oshodi 🎉', 'success');
+    document.getElementById('kyc-section-5').classList.remove('active');
+    document.getElementById('kyc-section-success').classList.add('active');
+    document.getElementById('kycProgress').style.width = '100%';
+    document.getElementById('kycPct').textContent = '100%';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  } catch(e) {
+    window._toast.show('Could not submit profile. Please try again.', 'error');
+    btn.textContent = '🎉 Activate My Account →'; btn.disabled = false;
+  }
+}
+
+function selectFreq(card, val) {
+  document.querySelectorAll('[onclick^="selectFreq"]').forEach(c => c.classList.remove('selected'));
+  card.classList.add('selected'); kycData2.shopFreq = val;
+}
+function selectSeller(card, val) {
+  document.querySelectorAll('[onclick^="selectSeller"]').forEach(c => c.classList.remove('selected'));
+  card.classList.add('selected'); kycData2.isSeller = val;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Sign In — Arena Market Oshodi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet"/>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link rel="stylesheet" href="css/auth.css"/>
+</head>
+<body>
+<div class="auth-root">
+
+  <!-- ══ Left Visual Panel ═════════════════════════════════ -->
+  <div class="auth-visual">
+    <div class="market-symbols" aria-hidden="true">
+      <span class="market-sym" style="font-size:5rem;top:8%;left:6%;--dur:7s;--del:0s;">👟</span>
+      <span class="market-sym" style="font-size:3rem;top:24%;right:10%;--dur:5s;--del:1.2s;">👗</span>
+      <span class="market-sym" style="font-size:4rem;top:48%;left:8%;--dur:8s;--del:0.5s;">📱</span>
+      <span class="market-sym" style="font-size:2.8rem;top:68%;right:12%;--dur:6s;--del:2s;">🥦</span>
+      <span class="market-sym" style="font-size:3rem;bottom:16%;left:18%;--dur:7s;--del:1s;">🍎</span>
+      <span class="market-sym" style="font-size:2.5rem;top:38%;left:55%;--dur:9s;--del:3s;">🧸</span>
+      <span class="market-sym" style="font-size:2rem;top:16%;left:40%;--dur:6s;--del:1.8s;">🥩</span>
+    </div>
+
+    <div class="auth-visual-brand">
+      <a href="index.html">
+        <div class="auth-visual-logo">🏪</div>
+        <div><div class="auth-visual-name">Arena Market Oshodi<small>Oshodi's Premier Marketplace</small></div></div>
+      </a>
+    </div>
+
+    <div class="auth-visual-content">
+      <div class="auth-visual-badge">👋 Welcome Back</div>
+      <h1 class="auth-visual-title">
+        Your Market,<br/>
+        <span>Your Way</span><br/>
+        Awaits
+      </h1>
+      <p class="auth-visual-desc">Your cart, wishlist, orders and personalised market feed are ready. Sign back in and keep shopping the smart way.</p>
+      <div class="auth-stats-grid">
+        <div class="auth-stat-box"><div class="auth-stat-box-num" style="color:var(--orange);">25K+</div><div class="auth-stat-box-label">Products</div></div>
+        <div class="auth-stat-box"><div class="auth-stat-box-num" style="color:var(--gold);">12K+</div><div class="auth-stat-box-label">Happy Buyers</div></div>
+        <div class="auth-stat-box"><div class="auth-stat-box-num" style="color:var(--orange);">500+</div><div class="auth-stat-box-label">Sellers</div></div>
+        <div class="auth-stat-box"><div class="auth-stat-box-num" style="color:var(--gold);">8</div><div class="auth-stat-box-label">Sections</div></div>
+      </div>
+    </div>
+
+    <div class="auth-bottom-strip">
+      <span style="font-size:1.2rem;">🔒</span>
+      <span>Secure Sign-In · NDPR Compliant · Escrow Protected Payments</span>
+    </div>
+  </div>
+
+  <!-- ══ Right Form Panel ═══════════════════════════════════ -->
+  <div class="auth-form-panel">
+    <div class="auth-form-box">
+      <div class="auth-form-header">
+        <span class="badge badge-green mb-12">🔐 Secure Sign In</span>
+        <h2>Sign In to Your Account</h2>
+        <p>Access your orders, wishlist and personalised market dashboard.</p>
+      </div>
+
+      <div class="alert alert-danger" id="loginError" style="display:none;">
+        <span>⚠</span><span id="loginErrorMsg">Invalid email or password.</span>
+      </div>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label class="form-label">Email Address <span class="req">*</span></label>
+          <div class="input-wrap">
+            <span class="input-icon">✉</span>
+            <input type="email" name="email" class="form-control" placeholder="your@email.com"
+              data-validate="required|email" data-label="Email" autocomplete="email"/>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" style="display:flex;align-items:center;justify-content:space-between;">
+            <span>Password <span class="req">*</span></span>
+            <a href="#" style="font-size:.8rem;color:var(--orange-mid);font-weight:700;" onclick="showForgotPw(event)">Forgot password?</a>
+          </label>
+          <div class="input-wrap" style="position:relative;">
+            <span class="input-icon">🔒</span>
+            <input type="password" name="password" id="loginPassword" class="form-control"
+              placeholder="Your password"
+              data-validate="required" data-label="Password" autocomplete="current-password"/>
+            <button type="button" data-toggle-pw="loginPassword"
+              style="position:absolute;right:14px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;font-size:1rem;">👁</button>
+          </div>
+        </div>
+
+        <div class="form-group" style="margin-bottom:28px;">
+          <label class="check-label">
+            <input type="checkbox" id="rememberMe"/>
+            <span>Keep me signed in on this device</span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-green w-full btn-lg" id="loginBtn">Sign In →</button>
+      </form>
+
+      <div class="auth-divider"><span>or sign in as demo</span></div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;">
+        <button class="social-btn" onclick="setDemo('buyer')" style="flex-direction:column;padding:14px 8px;gap:6px;">
+          <span style="font-size:1.4rem;">🛒</span>
+          <span style="font-size:.75rem;font-weight:700;">Buyer</span>
+        </button>
+        <button class="social-btn" onclick="setDemo('seller')" style="flex-direction:column;padding:14px 8px;gap:6px;">
+          <span style="font-size:1.4rem;">🏪</span>
+          <span style="font-size:.75rem;font-weight:700;">Seller</span>
+        </button>
+        <button class="social-btn" onclick="setDemo('business')" style="flex-direction:column;padding:14px 8px;gap:6px;">
+          <span style="font-size:1.4rem;">🏢</span>
+          <span style="font-size:.75rem;font-weight:700;">Business</span>
+        </button>
+      </div>
+
+      <div class="auth-footer">
+        Don't have an account? <a href="signup.html">Create one free →</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Forgot Password Modal -->
+<div id="forgotPwModal" style="display:none;position:fixed;inset:0;background:rgba(15,52,96,.6);
+  z-index:2000;align-items:center;justify-content:center;">
+  <div style="padding:40px;border-radius:var(--radius-lg);max-width:440px;width:90%;
+    background:#fff;box-shadow:var(--shadow-lg);">
+    <h3 style="margin-bottom:10px;font-size:1.2rem;color:var(--navy);">Reset Your Password</h3>
+    <p style="font-size:.9rem;color:var(--text-soft);margin-bottom:24px;">Enter your email and we'll send you a reset link.</p>
+    <div class="form-group">
+      <label class="form-label">Email Address</label>
+      <input type="email" id="resetEmail" class="form-control" placeholder="your@email.com"/>
+    </div>
+    <div style="display:flex;gap:12px;">
+      <button class="btn btn-outline" style="flex:1;" onclick="closeForgotPw()">Cancel</button>
+      <button class="btn btn-green" style="flex:1;" onclick="sendReset()">Send Reset Link</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/app.js"></script>
+<script src="js/supabase.js"></script>
+<script>
+function setDemo(role) {
+  const map = { buyer:'buyer@demo.arenamarket.ng', seller:'seller@demo.arenamarket.ng', business:'business@demo.arenamarket.ng' };
+  document.querySelector('[name="email"]').value    = map[role] || '';
+  document.querySelector('[name="password"]').value = 'Demo@1234';
+  window._toast.show('Demo credentials filled — press Sign In.', 'info');
+}
+function showForgotPw(e) { e.preventDefault(); document.getElementById('forgotPwModal').style.display = 'flex'; }
+function closeForgotPw() { document.getElementById('forgotPwModal').style.display = 'none'; }
+async function sendReset() {
+  const email = document.getElementById('resetEmail').value.trim();
+  if (!email) { window._toast.show('Please enter your email address.', 'error'); return; }
+  try {
+    const { error } = await _sb.auth.resetPasswordForEmail(email, { redirectTo: window.location.origin + '/login.html' });
+    if (error) throw error;
+    window._toast.show('Password reset link sent to ' + email, 'success');
+    closeForgotPw();
+  } catch (err) {
+    window._toast.show('Could not send reset email: ' + err.message, 'error');
+  }
+}
+document.addEventListener('DOMContentLoaded', async () => {
+  try { if (await SupabaseAuth.isLoggedIn()) window.location.href = 'dashboard.html'; } catch(e) {}
+  const form = document.getElementById('loginForm');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const errDiv = document.getElementById('loginError');
+    const errMsg = document.getElementById('loginErrorMsg');
+    errDiv.style.display = 'none';
+    const result = FormValidator.validate(form);
+    if (!result.isValid) { FormValidator.showErrors(form, result.errors); return; }
+    const fd  = new FormData(form);
+    const btn = document.getElementById('loginBtn');
+    btn.textContent = 'Signing In…'; btn.classList.add('btn-loading'); btn.disabled = true;
+    try {
+      await SupabaseAuth.signIn(fd.get('email'), fd.get('password'));
+      window._toast.show('Welcome back! Redirecting…', 'success');
+      setTimeout(() => { window.location.href = 'security.html'; }, 1200);
+    } catch (err) {
+      errMsg.textContent = err.message || 'Invalid email or password.';
+      errDiv.style.display = 'flex';
+      btn.textContent = 'Sign In →'; btn.classList.remove('btn-loading'); btn.disabled = false;
+    }
+  });
+});
+</script>
+</body>
+</html>

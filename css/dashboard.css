@@ -1,0 +1,67 @@
+/* ============================================================
+   ARENA MARKET OSHODI — Dashboard CSS  v2.0
+   ============================================================ */
+
+/* Most dashboard styles live in styles.css.
+   This file contains dashboard-specific overrides and extras. */
+
+/* ── Sidebar mobile toggle ──────────────────────────────── */
+@media (max-width: 900px) {
+  .dash-sidebar {
+    position: fixed; top: 0; left: 0; bottom: 0;
+    transform: translateX(-100%); transition: transform .3s ease;
+    z-index: 500;
+  }
+  .dash-sidebar.open { transform: translateX(0); }
+
+  .dash-main { margin-left: 0; }
+
+  .dash-topbar { position: sticky; top: 0; }
+
+  .dash-content { padding: 16px; }
+
+  .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .dash-search input { width: 140px; }
+}
+
+@media (max-width: 600px) {
+  .kpi-grid { grid-template-columns: 1fr; }
+  .dash-topbar-right .dash-search { display: none; }
+}
+
+/* ── Stat card (progress panel) ─────────────────────────── */
+.stat-card {
+  background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius);
+  padding: 20px; display: flex; align-items: center; gap: 16px;
+}
+.stat-icon {
+  width: 48px; height: 48px; border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0;
+}
+.stat-icon.teal    { background: #ccfbf1; }
+.stat-icon.green   { background: var(--green-pale); }
+.stat-icon.gold    { background: var(--amber-pale); }
+.stat-icon.violet  { background: #ede9fe; }
+.stat-value  { font-family: var(--font-display); font-size: 1.8rem; font-weight: 800; color: var(--ink); }
+.stat-label  { font-size: .78rem; color: var(--text-muted); font-weight: 600; margin-top: 2px; }
+
+/* ── Engagement grid ────────────────────────────────────── */
+.engagement-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
+.engagement-card {
+  background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius);
+  padding: 24px; text-align: center;
+}
+.engagement-icon { font-size: 2.2rem; margin-bottom: 12px; }
+.engagement-card h4 { font-size: .92rem; font-weight: 800; color: var(--ink); margin-bottom: 6px; }
+.engagement-card p  { font-size: .82rem; color: var(--text-muted); line-height: 1.65; }
+
+@media (max-width: 1000px) { .engagement-grid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 600px)  { .engagement-grid { grid-template-columns: 1fr; } }
+
+/* ── Overlay for mobile sidebar ─────────────────────────── */
+.sidebar-overlay {
+  display: none; position: fixed; inset: 0;
+  background: rgba(13,27,15,.5); z-index: 499;
+}
+.sidebar-overlay.show { display: block; }

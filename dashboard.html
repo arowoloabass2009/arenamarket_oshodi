@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>My Dashboard — Arena Market Oshodi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet"/>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link rel="stylesheet" href="css/dashboard.css"/>
+</head>
+<body class="dashboard-root">
+
+<!-- ════════════ SIDEBAR ════════════════════════════════════ -->
+<aside class="dash-sidebar" id="sidebar">
+  <div class="dash-sidebar-brand">
+    <a href="index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;">
+      <div class="dash-brand-logo">🏪</div>
+    </a>
+    <div class="dash-brand-name">Arena Market <span>Oshodi</span></div>
+    <div class="dash-brand-sub">Digital Marketplace</div>
+  </div>
+
+  <nav class="dash-nav">
+    <div class="dash-nav-section">
+      <div class="dash-nav-heading">Overview</div>
+      <div class="dash-nav-item active" onclick="showPanel('overview')"><span class="dash-nav-icon">🏠</span> Dashboard</div>
+      <div class="dash-nav-item" onclick="showPanel('orders')"><span class="dash-nav-icon">📦</span> My Orders<span class="dash-nav-badge">3</span></div>
+      <div class="dash-nav-item" onclick="showPanel('wishlist')"><span class="dash-nav-icon">❤️</span> Wishlist</div>
+      <div class="dash-nav-item" onclick="showPanel('tracking')"><span class="dash-nav-icon">🚚</span> Track Delivery</div>
+    </div>
+
+    <div class="dash-nav-section">
+      <div class="dash-nav-heading">Market Sections</div>
+      <div class="dash-nav-item" onclick="showPanel('shoes')"><span class="dash-nav-icon">👟</span> Shoes</div>
+      <div class="dash-nav-item" onclick="showPanel('clothes')"><span class="dash-nav-icon">👗</span> Clothes</div>
+      <div class="dash-nav-item" onclick="showPanel('electronics')"><span class="dash-nav-icon">📱</span> Electronics</div>
+      <div class="dash-nav-item" onclick="showPanel('veggies')"><span class="dash-nav-icon">🥦</span> Vegetables &amp; Peppers</div>
+      <div class="dash-nav-item" onclick="showPanel('fruits')"><span class="dash-nav-icon">🍎</span> Fruits</div>
+      <div class="dash-nav-item" onclick="showPanel('abateur')"><span class="dash-nav-icon">🥩</span> Abattoir</div>
+      <div class="dash-nav-item" onclick="showPanel('kids')"><span class="dash-nav-icon">🧸</span> Kids Materials</div>
+      <div class="dash-nav-item" onclick="showPanel('others')"><span class="dash-nav-icon">🛍</span> Other Necessities</div>
+    </div>
+
+    <div class="dash-nav-section">
+      <div class="dash-nav-heading">Account</div>
+      <div class="dash-nav-item" onclick="showPanel('profile')"><span class="dash-nav-icon">👤</span> My Profile</div>
+      <div class="dash-nav-item" onclick="showPanel('payments')"><span class="dash-nav-icon">💳</span> Payments</div>
+      <div class="dash-nav-item" onclick="showPanel('settings')"><span class="dash-nav-icon">⚙️</span> Settings</div>
+    </div>
+  </nav>
+
+  <div class="dash-sidebar-user">
+    <div class="dash-user-card">
+      <div class="dash-user-avatar" id="userAvatar">A</div>
+      <div>
+        <div class="dash-user-name" id="userName">Loading…</div>
+        <div class="dash-user-role" id="userRole">buyer</div>
+      </div>
+      <div class="dash-user-actions">
+        <button class="dash-icon-btn" title="Sign Out" onclick="SupabaseAuth.signOut()">⏻</button>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<!-- ════════════ MAIN ════════════════════════════════════════ -->
+<div class="dash-main">
+
+  <div class="dash-topbar">
+    <div class="dash-topbar-left">
+      <h1 id="topbarTitle">My Dashboard</h1>
+      <p id="topbarSub">Welcome back — here's your market overview</p>
+    </div>
+    <div class="dash-topbar-right">
+      <div class="dash-search"><span>🔍</span><input type="text" placeholder="Search products, orders…" id="searchInput"/></div>
+      <a href="kyc1.html" class="btn btn-outline btn-sm">Complete Profile</a>
+      <button class="btn btn-green btn-sm" onclick="window.location.href='index.html'">+ Shop Now</button>
+    </div>
+  </div>
+
+  <div class="dash-content">
+
+    <!-- OVERVIEW PANEL -->
+    <div id="panel-overview">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-top"><div><div class="kpi-val" data-counter="3">0</div><div class="kpi-label">Active Orders</div></div><div class="kpi-icon orange">📦</div></div>
+          <div class="kpi-change up">↑ 1 new this week</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top"><div><div class="kpi-val" data-counter="18">0</div><div class="kpi-label">Wishlist Items</div></div><div class="kpi-icon gold">❤️</div></div>
+          <div class="kpi-change up">↑ 5 added recently</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top"><div><div class="kpi-val">₦<span data-counter="47500" data-nosep>0</span></div><div class="kpi-label">Total Spent</div></div><div class="kpi-icon navy">💰</div></div>
+          <div class="kpi-change up">↑ Lifetime value</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top"><div><div class="kpi-val" data-counter="240">0</div><div class="kpi-label">Reward Points</div></div><div class="kpi-icon emerald">🏆</div></div>
+          <div class="kpi-change up">↑ Silver Member</div>
+        </div>
+      </div>
+
+      <div class="grid-2" style="gap:24px;margin-bottom:24px;">
+        <div class="dash-panel">
+          <div class="dash-panel-header"><h3>📦 Recent Orders</h3><span class="badge badge-green">3 Active</span></div>
+          <div class="dash-panel-body">
+            <div class="order-row">
+              <div class="order-icon orange">👟</div>
+              <div style="flex:1;"><div class="order-title">Premium Canvas Sneakers</div><div class="order-meta">Order #AMO-7A2B · Processing · Oshodi</div></div>
+              <div style="text-align:right;"><div class="order-price">₦7,500</div><span class="badge badge-green" style="font-size:.65rem;">Processing</span></div>
+            </div>
+            <div class="order-row">
+              <div class="order-icon teal">📱</div>
+              <div style="flex:1;"><div class="order-title">Tecno Spark 20 Pro</div><div class="order-meta">Order #AMO-8C3D · Out for Delivery</div></div>
+              <div style="text-align:right;"><div class="order-price">₦185,000</div><span class="badge badge-teal" style="font-size:.65rem;">Delivery</span></div>
+            </div>
+            <div class="order-row">
+              <div class="order-icon emerald">🥦</div>
+              <div style="flex:1;"><div class="order-title">Tomato &amp; Pepper Basket 5kg</div><div class="order-meta">Order #AMO-9E4F · Ready for Pickup</div></div>
+              <div style="text-align:right;"><div class="order-price">₦3,200</div><span class="badge badge-emerald" style="font-size:.65rem;">Pickup Ready</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dash-panel">
+          <div class="dash-panel-header"><h3>⚡ Recent Activity</h3><span class="badge badge-navy">Today</span></div>
+          <div class="dash-panel-body">
+            <div class="activity-item"><div class="activity-dot orange">📦</div><div><div class="activity-text"><strong>Order confirmed</strong> — Tecno Spark 20 Pro is on its way</div><div class="activity-time">1 hour ago</div></div></div>
+            <div class="activity-item"><div class="activity-dot gold">❤️</div><div><div class="activity-text"><strong>Wishlist saved</strong> — Italian Cut Suit added</div><div class="activity-time">3 hours ago</div></div></div>
+            <div class="activity-item"><div class="activity-dot emerald">🚚</div><div><div class="activity-text"><strong>Order ready!</strong> — Tomato basket ready for pickup</div><div class="activity-time">5 hours ago</div></div></div>
+            <div class="activity-item"><div class="activity-dot teal">🏆</div><div><div class="activity-text"><strong>Silver Member</strong> — Loyalty milestone achieved</div><div class="activity-time">Yesterday</div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-panel" style="margin-bottom:24px;">
+        <div class="dash-panel-header"><h3>📊 Your Favourite Sections</h3><span class="badge badge-green">Personalised</span></div>
+        <div class="dash-panel-body">
+          <div class="cat-row"><span class="cat-name">👗 Clothes</span><div class="cat-bar"><div class="cat-fill" style="width:80%;"></div></div><span class="cat-pct">80%</span></div>
+          <div class="cat-row"><span class="cat-name">📱 Electronics</span><div class="cat-bar"><div class="cat-fill" style="width:65%;"></div></div><span class="cat-pct">65%</span></div>
+          <div class="cat-row"><span class="cat-name">🥦 Vegetables</span><div class="cat-bar"><div class="cat-fill" style="width:55%;"></div></div><span class="cat-pct">55%</span></div>
+          <div class="cat-row"><span class="cat-name">👟 Shoes</span><div class="cat-bar"><div class="cat-fill" style="width:40%;"></div></div><span class="cat-pct">40%</span></div>
+          <div class="cat-row"><span class="cat-name">🧸 Kids</span><div class="cat-bar"><div class="cat-fill" style="width:25%;"></div></div><span class="cat-pct">25%</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ORDERS PANEL -->
+    <div id="panel-orders" style="display:none;">
+      <div class="dash-panel">
+        <div class="dash-panel-header"><h3>📦 My Orders</h3><span class="badge badge-green">3 Active</span></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Order ID</th><th>Product</th><th>Section</th><th>Amount</th><th>Type</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td><strong>#AMO-7A2B</strong></td><td>Premium Canvas Sneakers</td><td><span class="badge badge-green">Shoes</span></td><td><strong>₦7,500</strong></td><td>Delivery</td><td><span class="badge badge-green">Processing</span></td></tr>
+              <tr><td><strong>#AMO-8C3D</strong></td><td>Tecno Spark 20 Pro</td><td><span class="badge badge-teal">Electronics</span></td><td><strong>₦185,000</strong></td><td>Delivery</td><td><span class="badge badge-teal">Out for Delivery</span></td></tr>
+              <tr><td><strong>#AMO-9E4F</strong></td><td>Tomato &amp; Pepper Basket</td><td><span class="badge badge-emerald">Vegetables</span></td><td><strong>₦3,200</strong></td><td>Pickup</td><td><span class="badge badge-emerald">Ready for Pickup</span></td></tr>
+              <tr><td><strong>#AMO-6G1H</strong></td><td>Ankara Fabric Set</td><td><span class="badge badge-violet">Clothes</span></td><td><strong>₦8,500</strong></td><td>Delivery</td><td><span class="badge badge-success">Delivered ✓</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- WISHLIST PANEL -->
+    <div id="panel-wishlist" style="display:none;">
+      <div class="dash-panel">
+        <div class="dash-panel-header"><h3>❤️ My Wishlist</h3><span class="badge badge-green">18 Items</span></div>
+        <div class="dash-panel-body">
+          <div class="alert alert-gold">💡 Your wishlist is synced across devices. Share it with family or use it to plan bulk purchases.</div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;margin-top:16px;">
+            <div class="card card-sm"><div class="card-body" style="text-align:center;"><div style="font-size:2rem;margin-bottom:8px;">👗</div><div style="font-size:.88rem;font-weight:700;color:var(--navy);">Italian Cut Suit</div><div style="font-size:.8rem;color:var(--text-muted);margin:4px 0;">₦45,000</div><button class="btn btn-green btn-xs mt-8 w-full" onclick="window._toast.show('Added to cart!','success')">Add to Cart</button></div></div>
+            <div class="card card-sm"><div class="card-body" style="text-align:center;"><div style="font-size:2rem;margin-bottom:8px;">📱</div><div style="font-size:.88rem;font-weight:700;color:var(--navy);">HP Pavilion Laptop</div><div style="font-size:.8rem;color:var(--text-muted);margin:4px 0;">₦420,000</div><button class="btn btn-green btn-xs mt-8 w-full" onclick="window._toast.show('Added to cart!','success')">Add to Cart</button></div></div>
+            <div class="card card-sm"><div class="card-body" style="text-align:center;"><div style="font-size:2rem;margin-bottom:8px;">🧸</div><div style="font-size:.88rem;font-weight:700;color:var(--navy);">STEM Building Blocks</div><div style="font-size:.8rem;color:var(--text-muted);margin:4px 0;">₦8,500</div><button class="btn btn-green btn-xs mt-8 w-full" onclick="window._toast.show('Added to cart!','success')">Add to Cart</button></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TRACKING PANEL -->
+    <div id="panel-tracking" style="display:none;">
+      <div class="dash-panel">
+        <div class="dash-panel-header"><h3>🚚 Delivery Tracker</h3></div>
+        <div class="dash-panel-body" style="max-width:600px;">
+          <div class="alert alert-success">🚚 <strong>Tecno Spark 20 Pro</strong> is out for delivery. Expected today by 6pm.</div>
+          <div style="display:flex;flex-direction:column;gap:4px;margin-top:24px;">
+            <div class="tracker-step"><div class="tracker-dot done">✓</div><div><div class="tracker-label">Order Confirmed</div><div class="tracker-sub">June 10, 2026 · 10:00am</div></div></div>
+            <div class="tracker-step"><div class="tracker-dot done">✓</div><div><div class="tracker-label">Seller Packed &amp; Ready</div><div class="tracker-sub">June 10, 2026 · 12:30pm</div></div></div>
+            <div class="tracker-step"><div class="tracker-dot done">✓</div><div><div class="tracker-label">Picked Up by Rider</div><div class="tracker-sub">June 10, 2026 · 2:00pm</div></div></div>
+            <div class="tracker-step"><div class="tracker-dot active">🚚</div><div><div class="tracker-label">Out for Delivery — En Route</div><div class="tracker-sub" style="color:var(--orange);">Today · Est. 6pm</div></div></div>
+            <div class="tracker-step" style="opacity:.4;"><div class="tracker-dot">🏠</div><div><div class="tracker-label">Delivered</div><div class="tracker-sub">Pending</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAYMENTS PANEL -->
+    <div id="panel-payments" style="display:none;">
+      <div class="dash-panel">
+        <div class="dash-panel-header"><h3>💳 Payment Methods</h3><button class="btn btn-green btn-sm" onclick="window._toast.show('Add payment method coming soon!','info')">+ Add Method</button></div>
+        <div class="dash-panel-body">
+          <div class="alert alert-info" style="margin-bottom:24px;">All payments are secured by SSL encryption and our escrow protection system.</div>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <div class="payment-method-card active"><div class="payment-method-icon">💳</div><div><div class="payment-method-name">Debit Card ···· 4821</div><div class="payment-method-sub">Visa · Expires 08/27 · Default</div></div><span class="badge badge-emerald" style="margin-left:auto;">Active</span></div>
+            <div class="payment-method-card"><div class="payment-method-icon">🏦</div><div><div class="payment-method-name">Bank Transfer (GTBank)</div><div class="payment-method-sub">Account ···· 6721</div></div></div>
+            <div class="payment-method-card"><div class="payment-method-icon">📱</div><div><div class="payment-method-name">OPay Mobile Wallet</div><div class="payment-method-sub">+234 812 ··· ···</div></div></div>
+          </div>
+          <div style="margin-top:24px;">
+            <h4 style="font-size:.95rem;font-weight:800;color:var(--navy);margin-bottom:16px;">Transaction History</h4>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Date</th><th>Description</th><th>Method</th><th>Amount</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td>Jun 10</td><td>Tecno Spark 20 Pro</td><td>Card</td><td>₦185,000</td><td><span class="badge badge-success">Paid</span></td></tr>
+                  <tr><td>Jun 10</td><td>Tomato &amp; Pepper Basket</td><td>Transfer</td><td>₦3,200</td><td><span class="badge badge-success">Paid</span></td></tr>
+                  <tr><td>Jun 9</td><td>Premium Canvas Sneakers</td><td>OPay</td><td>₦7,500</td><td><span class="badge badge-green">Escrow</span></td></tr>
+                  <tr><td>Jun 7</td><td>Ankara Fabric Set</td><td>Card</td><td>₦8,500</td><td><span class="badge badge-success">Settled</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROFILE PANEL -->
+    <div id="panel-profile" style="display:none;">
+      <div class="dash-panel">
+        <div class="dash-panel-header"><h3>👤 My Profile</h3><a href="kyc1.html" class="btn btn-outline btn-sm">Edit Profile</a></div>
+        <div class="dash-panel-body">
+          <div style="display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:flex-start;">
+            <div style="text-align:center;">
+              <div style="width:100px;height:100px;border-radius:50%;background:linear-gradient(135deg,var(--orange),var(--orange-mid));display:flex;align-items:center;justify-content:center;font-size:2.5rem;font-weight:900;color:#fff;font-family:var(--font-display);margin:0 auto 16px;" id="profileAvatar">A</div>
+              <div style="font-size:1rem;font-weight:800;color:var(--navy);" id="profileName">Loading…</div>
+              <div style="font-size:.82rem;color:var(--text-muted);margin-top:4px;" id="profileRole">Buyer</div>
+              <span class="badge badge-gold mt-12">🥈 Silver Member</span>
+            </div>
+            <div>
+              <div class="grid-2" style="gap:16px;">
+                <div class="form-group"><label class="form-label">Email</label><div class="form-control" style="background:var(--bg);cursor:default;" id="profileEmail">—</div></div>
+                <div class="form-group"><label class="form-label">Phone</label><div class="form-control" style="background:var(--bg);cursor:default;" id="profilePhone">—</div></div>
+                <div class="form-group"><label class="form-label">State</label><div class="form-control" style="background:var(--bg);cursor:default;" id="profileState">Lagos</div></div>
+                <div class="form-group"><label class="form-label">Account Type</label><div class="form-control" style="background:var(--bg);cursor:default;">Individual Buyer</div></div>
+              </div>
+              <div class="alert alert-gold mt-16" style="margin-bottom:0;">🥈 <strong>Silver Member</strong> — Enjoy 3% cashback on all orders, priority support and early flash sale access.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SETTINGS PANEL -->
+    <div id="panel-settings" style="display:none;">
+      <div class="dash-panel">
+        <div class="dash-panel-header"><h3>⚙️ Account Settings</h3></div>
+        <div class="dash-panel-body">
+          <div style="max-width:500px;">
+            <div class="form-group"><label class="form-label">Display Name</label><input type="text" class="form-control" id="settingsName" placeholder="Your name"/></div>
+            <div class="form-group">
+              <label class="form-label">Notification Preferences</label>
+              <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px;">
+                <label class="check-label"><input type="checkbox" checked/> Order status updates via email</label>
+                <label class="check-label"><input type="checkbox" checked/> Delivery notifications via SMS</label>
+                <label class="check-label"><input type="checkbox" checked/> Flash sale and deals alerts</label>
+                <label class="check-label"><input type="checkbox"/> New arrivals in my favourite sections</label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Default Delivery Method</label>
+              <select class="form-control form-select">
+                <option>Home Delivery</option>
+                <option>Market Pickup — Oshodi Underbridge</option>
+                <option>Market Pickup — Arena Bus Stop</option>
+                <option>Market Pickup — Isale Oshodi</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Default Payment Method</label>
+              <select class="form-control form-select">
+                <option>Card Payment (Debit/Credit)</option>
+                <option>Bank Transfer</option>
+                <option>Mobile Money (OPay/PalmPay)</option>
+                <option>Cash on Delivery</option>
+              </select>
+            </div>
+            <button class="btn btn-green" onclick="window._toast.show('Settings saved!','success')">Save Settings</button>
+            <button class="btn btn-outline" style="margin-left:12px;" onclick="SupabaseAuth.signOut()">Sign Out</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION PANELS (generic redirects) -->
+    <div id="panel-shoes"       style="display:none;"><div class="dash-panel"><div class="dash-panel-header"><h3>👟 Shoes Section</h3><a href="index.html#shoes-section" class="btn btn-green btn-sm">Browse All</a></div><div class="dash-panel-body"><div class="alert alert-orange">Browse the full shoes collection on our main store page.</div><a href="index.html#shoes-section" class="btn btn-green mt-16">View Shoes →</a></div></div></div>
+    <div id="panel-clothes"     style="display:none;"><div class="dash-panel"><div class="dash-panel-header"><h3>👗 Clothes Section</h3><a href="index.html#clothes-section" class="btn btn-green btn-sm">Browse All</a></div><div class="dash-panel-body"><div class="alert alert-orange">Browse the full clothes collection on the main page.</div><a href="index.html#clothes-section" class="btn btn-green mt-16">View Clothes →</a></div></div></div>
+    <div id="panel-electronics" style="display:none;"><div class="dash-panel"><div class="dash-panel-header"><h3>📱 Electronics Section</h3></div><div class="dash-panel-body"><a href="index.html#electronics-section" class="btn btn-green">View Electronics →</a></div></div></div>
+    <div id="panel-veggies"     style="display:none;"><div class="dash-panel"><div class="dash-panel-header"><h3>🥦 Vegetables &amp; Peppers</h3></div><div class="dash-panel-body"><a href="index.html#veggies-section" class="btn btn-green">View Vegetables →</a></div></div></div>
+    <div id="panel-fruits"      style="display:none;"><div class="dash-panel"><div class="dash-panel-header"><h3>🍎 Fruits Section</h3></div><div class="dash-panel-body"><a href="index.html#fruits-section" class="btn btn-green">View Fruits →</a></div></div></div>
+    <div id="panel-abateur"     style="display:none;"><div class="dash-panel"><div class="dash-panel-header"><h3>🥩 Abattoir Section</h3></div><div class="dash-panel-body"><a href="index.html#abateur-section" class="btn btn-green">View Abattoir →</a></div></div></div>
+    <div id="panel-kids"        style="display:none;"><div class="dash-panel"><div class="dash-panel-header"><h3>🧸 Kids Materials</h3></div><div class="dash-panel-body"><a href="index.html#kids-section" class="btn btn-green">View Kids Section →</a></div></div></div>
+    <div id="panel-others"      style="display:none;"><div class="dash-panel"><div class="dash-panel-header"><h3>🛍 Other Necessities</h3></div><div class="dash-panel-body"><a href="index.html#others-section" class="btn btn-green">View Others →</a></div></div></div>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/app.js"></script>
+<script src="js/supabase.js"></script>
+<script>
+const panels = ['overview','orders','wishlist','tracking','shoes','clothes','electronics','veggies','fruits','abateur','kids','others','profile','payments','settings'];
+const titles  = {
+  overview:    ['My Dashboard',         'Welcome back — here\'s your market overview'],
+  orders:      ['My Orders',            'Track all your current and past orders'],
+  wishlist:    ['My Wishlist',          'Products saved for later'],
+  tracking:    ['Delivery Tracker',     'Real-time delivery status'],
+  shoes:       ['Shoes Section',        'Footwear for every occasion'],
+  clothes:     ['Clothes Section',      'Fashion, traditional and corporate wear'],
+  electronics: ['Electronics Section',  'Phones, laptops, TVs and accessories'],
+  veggies:     ['Vegetables & Peppers', 'Fresh farm produce delivered daily'],
+  fruits:      ['Fruits Section',       'Seasonal and tropical fruits'],
+  abateur:     ['Abattoir Section',     'Fresh meat and poultry — Halal certified'],
+  kids:        ['Kids Materials',       'Toys, school supplies and children\'s clothing'],
+  others:      ['Other Necessities',    'Household, beauty and daily essentials'],
+  profile:     ['My Profile',           'Your account details and preferences'],
+  payments:    ['Payment Methods',      'Manage your payment options and transactions'],
+  settings:    ['Account Settings',     'Manage your preferences and notifications'],
+};
+
+function showPanel(name) {
+  panels.forEach(p => { const el = document.getElementById('panel-' + p); if (el) el.style.display = (p === name) ? 'block' : 'none'; });
+  document.querySelectorAll('.dash-nav-item').forEach(item => item.classList.remove('active'));
+  const t = titles[name] || ['Dashboard',''];
+  document.getElementById('topbarTitle').textContent = t[0];
+  document.getElementById('topbarSub').textContent   = t[1];
+}
+
+document.addEventListener('DOMContentLoaded', async () => {
+  await SupabaseAuth.requireAuth('login.html');
+  try {
+    const profile = await SupabaseAuth.getProfile();
+    if (profile) {
+      const name    = ((profile.first_name || '') + ' ' + (profile.last_name || '')).trim() || 'Customer';
+      const initial = name.charAt(0).toUpperCase();
+      document.getElementById('userName').textContent      = name;
+      document.getElementById('userAvatar').textContent    = initial;
+      document.getElementById('userRole').textContent      = profile.role || 'buyer';
+      document.getElementById('profileName').textContent   = name;
+      document.getElementById('profileAvatar').textContent = initial;
+      document.getElementById('profileRole').textContent   = profile.role || 'Buyer';
+      document.getElementById('profileEmail').textContent  = profile.email || '—';
+      document.getElementById('settingsName').value        = name;
+    }
+  } catch(e) {
+    document.getElementById('userName').textContent      = 'Demo User';
+    document.getElementById('userAvatar').textContent    = 'D';
+    document.getElementById('profileName').textContent   = 'Demo User';
+    document.getElementById('profileAvatar').textContent = 'D';
+  }
+});
+
+document.getElementById('searchInput')?.addEventListener('input', debounce((e) => {
+  const query = e.target.value;
+  if (query.length > 2) window._toast.show('Searching: "' + query + '"…', 'info', 2000);
+}, 400));
+</script>
+</body>
+</html>
